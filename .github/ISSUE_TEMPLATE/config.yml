@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 获取完整数据
+    url: https://luwome.com/#/data-store
+    about: 按省份、年份和数据类型查看可交付的完整 Excel 数据
+  - name: 访问洛沃官网
+    url: https://luwome.com/
+    about: 了解洛沃数据与高考志愿填报服务
