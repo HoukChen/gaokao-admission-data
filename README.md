@@ -9,7 +9,7 @@
 [![访问数据商城](https://img.shields.io/badge/访问数据商城-1CBBB4?style=for-the-badge&logo=databricks&logoColor=white)](https://luwome.com/#/data-store)
 [![浏览数据文件](https://img.shields.io/badge/浏览数据文件-1677FF?style=for-the-badge&logo=microsoftexcel&logoColor=white)](samples/)
 
-[![Excel](https://img.shields.io/badge/Excel-608_份-217346?style=flat-square&logo=microsoftexcel&logoColor=white)](samples/)
+[![Excel](https://img.shields.io/badge/Excel-612_份-217346?style=flat-square&logo=microsoftexcel&logoColor=white)](samples/)
 [![覆盖地区](https://img.shields.io/badge/覆盖地区-30_省-1677FF?style=flat-square)](#覆盖地区)
 [![数据年份](https://img.shields.io/badge/年份跨度-2011--2026-1CBBB4?style=flat-square)](#数据全景)
 [![数据类型](https://img.shields.io/badge/数据类型-8_类-F59E0B?style=flat-square)](#数据目录)
@@ -32,7 +32,7 @@
 | 查看真实字段 | 不是空表模板，保留可理解的实际记录与字段关系 |
 | 验证数据结构 | 提前确认省份、年份、科类、批次、院校、专业、分数与位次字段 |
 | 评估数据质量 | 检查命名规范、字段完整度、表间关联能力和文件可读性 |
-| 快速开始分析 | 608 份 Excel 按地区归档，可下载单表，也可结合清单批量处理 |
+| 快速开始分析 | 612 份 Excel 按地区归档，可下载单表，也可结合清单批量处理 |
 
 ## 快速导航
 
@@ -49,10 +49,10 @@
 <table>
   <tr>
     <td align="center"><strong>30</strong><br><sub>省级地区</sub></td>
-    <td align="center"><strong>608</strong><br><sub>Excel 文件</sub></td>
+    <td align="center"><strong>612</strong><br><sub>Excel 文件</sub></td>
     <td align="center"><strong>8</strong><br><sub>数据类型</sub></td>
     <td align="center"><strong>2011–2026</strong><br><sub>年份跨度</sub></td>
-    <td align="center"><strong>8,174,529</strong><br><sub>正式数据源记录</sub></td>
+    <td align="center"><strong>8,225,146</strong><br><sub>正式数据源记录</sub></td>
     <td align="center"><strong>6–46</strong><br><sub>单表字段数</sub></td>
   </tr>
 </table>
@@ -63,8 +63,8 @@
 
 | 数据类型 | 文件数 | 主要内容 | 常见用途 |
 | :--- | ---: | :--- | :--- |
-| **院校录取分数** | 288 | 批次、专业组、选科要求、最低分与位次、计划及录取人数 | 院校趋势、冲稳保分析 |
-| **专业录取分数** | 138 | 院校与专业、专业代码、最低/平均/最高分及位次 | 专业定位、分数波动分析 |
+| **院校录取分数** | 290 | 批次、专业组、选科要求、最低分与位次、计划及录取人数 | 院校趋势、冲稳保分析 |
+| **专业录取分数** | 140 | 院校与专业、专业代码、最低/平均/最高分及位次 | 专业定位、分数波动分析 |
 | **招生计划** | 90 | 院校专业代码、选科要求、计划人数、学制、学费 | 招生变化、计划对比 |
 | **历年一分一段** | 30 | 分数、本分人数、累计人数 | 同位次换算、考生分布 |
 | **历年高考批次线** | 30 | 科类、批次、分数线、对应位次 | 批次趋势、过线分析 |

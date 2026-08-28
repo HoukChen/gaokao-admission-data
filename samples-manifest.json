@@ -1329,6 +1329,34 @@
       }
     },
     {
+      "sample_id": "专业录取分数_内蒙古_2026_样例",
+      "source": {
+        "file_name": "专业录取分数_内蒙古_2026_20260828.xlsx",
+        "data_type": "major-score",
+        "province_codes": [
+          "neimenggu"
+        ],
+        "province_names": [
+          "内蒙古"
+        ],
+        "years": [
+          "2026"
+        ],
+        "row_count": 21116,
+        "column_count": 20,
+        "file_size": 2041520,
+        "sha256": "dc77d76c2def7e41041ecf1da40d2010b3998593f38aafa1359978df3bcafab8",
+        "cloud_path": "data_store/内蒙古/专业录取分数_内蒙古_2026_20260828.xlsx"
+      },
+      "sample": {
+        "file_name": "专业录取分数_内蒙古_2026_样例.xlsx",
+        "row_count": 100,
+        "file_size": 16715,
+        "sha256": "8d06c81e2d35b1b535978c5ba044d8bd9bb7551efbe4767c163d5ba7f6097c69",
+        "cloud_path": "samples/内蒙古/专业录取分数_内蒙古_2026_样例.xlsx"
+      }
+    },
+    {
       "sample_id": "历年一分一段_内蒙古_历年_样例",
       "source": {
         "file_name": "历年一分一段_内蒙古_历年_20260815.xlsx",
@@ -1414,7 +1442,7 @@
     {
       "sample_id": "报考师专家版联表_内蒙古_2026_样例",
       "source": {
-        "file_name": "报考师专家版联表_内蒙古_2026_20260816.xlsx",
+        "file_name": "报考师专家版联表_内蒙古_2026_20260828.xlsx",
         "data_type": "expert-linked",
         "province_codes": [
           "neimenggu"
@@ -1427,15 +1455,15 @@
         ],
         "row_count": 23688,
         "column_count": 46,
-        "file_size": 4425715,
-        "sha256": "9fcaea8b0603353a1c4b7f1daa49e7caf8546ce4635dffcfc261705901b88940",
-        "cloud_path": "data_store/内蒙古/报考师专家版联表_内蒙古_2026_20260816.xlsx"
+        "file_size": 4496417,
+        "sha256": "f09481e0dde80c6d51c05ab462014b29430b629ba6e187a0620225359e7d4dee",
+        "cloud_path": "data_store/内蒙古/报考师专家版联表_内蒙古_2026_20260828.xlsx"
       },
       "sample": {
         "file_name": "报考师专家版联表_内蒙古_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 32208,
-        "sha256": "8d309b202d2935fd17d94c2dcbeb99dfa6fd8b46653081403905b9957e5585f9",
+        "file_size": 32216,
+        "sha256": "da40d57109e5843132e7a095f42bad69444bcb1010f7d8e2336279f407001591",
         "cloud_path": "samples/内蒙古/报考师专家版联表_内蒙古_2026_样例.xlsx"
       }
     },
@@ -1773,6 +1801,34 @@
         "file_size": 15032,
         "sha256": "d4590dea33d6a7099f01687a65ac04009ce1724e760de1fcc4ceb2dad92687d5",
         "cloud_path": "samples/内蒙古/院校录取分数_内蒙古_2025_样例.xlsx"
+      }
+    },
+    {
+      "sample_id": "院校录取分数_内蒙古_2026_样例",
+      "source": {
+        "file_name": "院校录取分数_内蒙古_2026_20260828.xlsx",
+        "data_type": "college-score",
+        "province_codes": [
+          "neimenggu"
+        ],
+        "province_names": [
+          "内蒙古"
+        ],
+        "years": [
+          "2026"
+        ],
+        "row_count": 6590,
+        "column_count": 17,
+        "file_size": 526094,
+        "sha256": "c14939dbf2fbf930d7b34133ee914a980cd2e9732773c96cb136729bb624d0c3",
+        "cloud_path": "data_store/内蒙古/院校录取分数_内蒙古_2026_20260828.xlsx"
+      },
+      "sample": {
+        "file_name": "院校录取分数_内蒙古_2026_样例.xlsx",
+        "row_count": 100,
+        "file_size": 14142,
+        "sha256": "8fa04d679085249739c45be6569438f300d5cd467bd36b842cbc231f590a0b47",
+        "cloud_path": "samples/内蒙古/院校录取分数_内蒙古_2026_样例.xlsx"
       }
     },
     {
@@ -2502,6 +2558,34 @@
       }
     },
     {
+      "sample_id": "专业录取分数_吉林_2026_样例",
+      "source": {
+        "file_name": "专业录取分数_吉林_2026_20260828.xlsx",
+        "data_type": "major-score",
+        "province_codes": [
+          "jilin"
+        ],
+        "province_names": [
+          "吉林"
+        ],
+        "years": [
+          "2026"
+        ],
+        "row_count": 17910,
+        "column_count": 20,
+        "file_size": 1871624,
+        "sha256": "9d74c24cad76c73432daa4166a554783f56bfc8b2038f018d215be0b2c82df66",
+        "cloud_path": "data_store/吉林/专业录取分数_吉林_2026_20260828.xlsx"
+      },
+      "sample": {
+        "file_name": "专业录取分数_吉林_2026_样例.xlsx",
+        "row_count": 100,
+        "file_size": 21823,
+        "sha256": "2a13ce42b5d6a5cdb825bfe263c02cf285b03087529417f4290274fee8cc842b",
+        "cloud_path": "samples/吉林/专业录取分数_吉林_2026_样例.xlsx"
+      }
+    },
+    {
       "sample_id": "历年一分一段_吉林_历年_样例",
       "source": {
         "file_name": "历年一分一段_吉林_历年_20260815.xlsx",
@@ -2587,7 +2671,7 @@
     {
       "sample_id": "报考师专家版联表_吉林_2026_样例",
       "source": {
-        "file_name": "报考师专家版联表_吉林_2026_20260816.xlsx",
+        "file_name": "报考师专家版联表_吉林_2026_20260828.xlsx",
         "data_type": "expert-linked",
         "province_codes": [
           "jilin"
@@ -2600,15 +2684,15 @@
         ],
         "row_count": 20472,
         "column_count": 46,
-        "file_size": 3863013,
-        "sha256": "db59dd1d141b27dd2dac7a1c4ae93cc7a9b36bc8b2b5fe285226586c928cddb3",
-        "cloud_path": "data_store/吉林/报考师专家版联表_吉林_2026_20260816.xlsx"
+        "file_size": 3920613,
+        "sha256": "0577fd632cfb22a447d466da85ea7a29f1c3ffd581215bace03e2b114660b606",
+        "cloud_path": "data_store/吉林/报考师专家版联表_吉林_2026_20260828.xlsx"
       },
       "sample": {
         "file_name": "报考师专家版联表_吉林_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 30829,
-        "sha256": "b6409227b35c5a7a36cced2e4b57ebc4880ff05eadb953ef292e1164b629009a",
+        "file_size": 29564,
+        "sha256": "5433edc7e0f5267d60b9a9d70a070f4d42c77db7abc7ccd91ec19d94593eb43c",
         "cloud_path": "samples/吉林/报考师专家版联表_吉林_2026_样例.xlsx"
       }
     },
@@ -2946,6 +3030,34 @@
         "file_size": 15021,
         "sha256": "ec79bd7844eafa636dff485feea4c30c52e5f6e4c240ea7deb9bad41c37a0b00",
         "cloud_path": "samples/吉林/院校录取分数_吉林_2025_样例.xlsx"
+      }
+    },
+    {
+      "sample_id": "院校录取分数_吉林_2026_样例",
+      "source": {
+        "file_name": "院校录取分数_吉林_2026_20260828.xlsx",
+        "data_type": "college-score",
+        "province_codes": [
+          "jilin"
+        ],
+        "province_names": [
+          "吉林"
+        ],
+        "years": [
+          "2026"
+        ],
+        "row_count": 5001,
+        "column_count": 17,
+        "file_size": 404266,
+        "sha256": "fb9c77b9accdda0c19cfcca9a6e2e7c30aa4cf30325796133e0b236bc81761ab",
+        "cloud_path": "data_store/吉林/院校录取分数_吉林_2026_20260828.xlsx"
+      },
+      "sample": {
+        "file_name": "院校录取分数_吉林_2026_样例.xlsx",
+        "row_count": 100,
+        "file_size": 14139,
+        "sha256": "ff76d18b8385027657a80bcc3881dab0a64a2a9696daf8c4cbe946cb3ff7ee6e",
+        "cloud_path": "samples/吉林/院校录取分数_吉林_2026_样例.xlsx"
       }
     },
     {
