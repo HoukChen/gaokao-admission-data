@@ -116,7 +116,7 @@
     {
       "sample_id": "专业录取分数_上海_2026_样例",
       "source": {
-        "file_name": "专业录取分数_上海_2026_20260815.xlsx",
+        "file_name": "专业录取分数_上海_2026_20261227.xlsx",
         "data_type": "major-score",
         "province_codes": [
           "shanghai"
@@ -127,17 +127,17 @@
         "years": [
           "2026"
         ],
-        "row_count": 782,
+        "row_count": 1905,
         "column_count": 20,
-        "file_size": 92524,
-        "sha256": "ef6fa8b506662126c52221db4c4834e3ff34872e65c679e4b7d64df7c8c878b7",
-        "cloud_path": "data_store/上海/专业录取分数_上海_2026_20260815.xlsx"
+        "file_size": 208715,
+        "sha256": "c20c3ab9e1f1764e84da543ab329528bb3fbf2dc67e2a3d1ae0fcb7d1a17016b",
+        "cloud_path": "data_store/上海/专业录取分数_上海_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "专业录取分数_上海_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 20336,
-        "sha256": "2561ffe7348bc082f892609aecd4f199fa388f89926293e5499e77942d9eef71",
+        "file_size": 17940,
+        "sha256": "29877a68ba18377632fc6a5b53cda53b15e53234d526bb131d283526354036cc",
         "cloud_path": "samples/上海/专业录取分数_上海_2026_样例.xlsx"
       }
     },
@@ -223,7 +223,7 @@
     {
       "sample_id": "报考师专家版联表_上海_2026_样例",
       "source": {
-        "file_name": "报考师专家版联表_上海_2026_20260816.xlsx",
+        "file_name": "报考师专家版联表_上海_2026_20261227.xlsx",
         "data_type": "expert-linked",
         "province_codes": [
           "shanghai"
@@ -236,15 +236,15 @@
         ],
         "row_count": 6716,
         "column_count": 46,
-        "file_size": 1265019,
-        "sha256": "dc061ebc97e2569203e5b9a7aacfb7edca94eec31cd62ea2252ee731ad45d34b",
-        "cloud_path": "data_store/上海/报考师专家版联表_上海_2026_20260816.xlsx"
+        "file_size": 1270744,
+        "sha256": "56148671177b6da03157cc6b27b3390828f138188433e25206277569b004e72e",
+        "cloud_path": "data_store/上海/报考师专家版联表_上海_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "报考师专家版联表_上海_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 34444,
-        "sha256": "c5560abe3135ee5927de173acbc33352d849c4bca81bdf1ed8a0b3ea2b177a39",
+        "file_size": 32725,
+        "sha256": "607601e7713374af18b5e4aed05cdbb24c3428c79e487ebfb37f5ac343bdf977",
         "cloud_path": "samples/上海/报考师专家版联表_上海_2026_样例.xlsx"
       }
     },
@@ -587,7 +587,7 @@
     {
       "sample_id": "院校录取分数_上海_2026_样例",
       "source": {
-        "file_name": "院校录取分数_上海_2026_20260815.xlsx",
+        "file_name": "院校录取分数_上海_2026_20261227.xlsx",
         "data_type": "college-score",
         "province_codes": [
           "shanghai"
@@ -598,17 +598,17 @@
         "years": [
           "2026"
         ],
-        "row_count": 1843,
+        "row_count": 1932,
         "column_count": 17,
-        "file_size": 137346,
-        "sha256": "b1b11c441d99a24660d7cc054be9ac4dade1a3b79660308e85be411b53894c03",
-        "cloud_path": "data_store/上海/院校录取分数_上海_2026_20260815.xlsx"
+        "file_size": 144157,
+        "sha256": "78d09775911d0bab9e38262392e57428fdbcfb7ca10ec342e2635f159c482cb8",
+        "cloud_path": "data_store/上海/院校录取分数_上海_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "院校录取分数_上海_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 13315,
-        "sha256": "e650a4b55c82fec5cdead2dd40effe84ab93534f76c764f49e6db5665218b3cc",
+        "file_size": 13365,
+        "sha256": "e7d099340ba840f720c20fb228bd2a5ec1378386f731a8360e09d5efec498e26",
         "cloud_path": "samples/上海/院校录取分数_上海_2026_样例.xlsx"
       }
     },
@@ -725,6 +725,34 @@
       }
     },
     {
+      "sample_id": "专业录取分数_云南_2026_样例",
+      "source": {
+        "file_name": "专业录取分数_云南_2026_20261227.xlsx",
+        "data_type": "major-score",
+        "province_codes": [
+          "yunnan"
+        ],
+        "province_names": [
+          "云南"
+        ],
+        "years": [
+          "2026"
+        ],
+        "row_count": 7187,
+        "column_count": 20,
+        "file_size": 770068,
+        "sha256": "ed698d27b4d7ed828b7a9246c10b635b9569b949cbb2f53152df207f442f11a1",
+        "cloud_path": "data_store/云南/专业录取分数_云南_2026_20261227.xlsx"
+      },
+      "sample": {
+        "file_name": "专业录取分数_云南_2026_样例.xlsx",
+        "row_count": 100,
+        "file_size": 18549,
+        "sha256": "65a8ae6de6f2555037cec06c7551c52fa66f0939852627f4290c0c81a5e87ac4",
+        "cloud_path": "samples/云南/专业录取分数_云南_2026_样例.xlsx"
+      }
+    },
+    {
       "sample_id": "历年一分一段_云南_历年_样例",
       "source": {
         "file_name": "历年一分一段_云南_历年_20260815.xlsx",
@@ -811,7 +839,7 @@
     {
       "sample_id": "报考师专家版联表_云南_2026_样例",
       "source": {
-        "file_name": "报考师专家版联表_云南_2026_20260816.xlsx",
+        "file_name": "报考师专家版联表_云南_2026_20261227.xlsx",
         "data_type": "expert-linked",
         "province_codes": [
           "yunnan"
@@ -824,15 +852,15 @@
         ],
         "row_count": 31624,
         "column_count": 46,
-        "file_size": 5865366,
-        "sha256": "afe40b1a22a9751f9ac888be36e6278efd38bf4b601a231261e116f458c656ab",
-        "cloud_path": "data_store/云南/报考师专家版联表_云南_2026_20260816.xlsx"
+        "file_size": 5850194,
+        "sha256": "7429fb1ada769b9e416a483acbb9611b54108564b8cafbce11dc55318943269f",
+        "cloud_path": "data_store/云南/报考师专家版联表_云南_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "报考师专家版联表_云南_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 30016,
-        "sha256": "3adebc09cf5e513054df277de48986a9af9ea3f2110e97cc40072bae3e5cf1ea",
+        "file_size": 30466,
+        "sha256": "b652c68280964d6a5f914ae302adde2e5046ceb8143fb1e526ae9c7c5e1b1a5a",
         "cloud_path": "samples/云南/报考师专家版联表_云南_2026_样例.xlsx"
       }
     },
@@ -1170,6 +1198,34 @@
         "file_size": 16347,
         "sha256": "5eced35b3f6dd2b747b9e2d26ce97447b0ada1bf440f8a55c2319f782cfa024f",
         "cloud_path": "samples/云南/院校录取分数_云南_2025_样例.xlsx"
+      }
+    },
+    {
+      "sample_id": "院校录取分数_云南_2026_样例",
+      "source": {
+        "file_name": "院校录取分数_云南_2026_20261227.xlsx",
+        "data_type": "college-score",
+        "province_codes": [
+          "yunnan"
+        ],
+        "province_names": [
+          "云南"
+        ],
+        "years": [
+          "2026"
+        ],
+        "row_count": 4429,
+        "column_count": 17,
+        "file_size": 325753,
+        "sha256": "3461102c27fcd3df14dc543c4775c96d36aa6a6c2e642366d5ec8574e220ef05",
+        "cloud_path": "data_store/云南/院校录取分数_云南_2026_20261227.xlsx"
+      },
+      "sample": {
+        "file_name": "院校录取分数_云南_2026_样例.xlsx",
+        "row_count": 100,
+        "file_size": 14520,
+        "sha256": "fce353bfcd6d9a3002d6ad8a7f403366154988ab9865efb74e1ea42b022d057e",
+        "cloud_path": "samples/云南/院校录取分数_云南_2026_样例.xlsx"
       }
     },
     {
@@ -1946,7 +2002,7 @@
     {
       "sample_id": "专业录取分数_北京_2026_样例",
       "source": {
-        "file_name": "专业录取分数_北京_2026_20260815.xlsx",
+        "file_name": "专业录取分数_北京_2026_20261227.xlsx",
         "data_type": "major-score",
         "province_codes": [
           "beijing"
@@ -1957,17 +2013,17 @@
         "years": [
           "2026"
         ],
-        "row_count": 1944,
+        "row_count": 2924,
         "column_count": 20,
-        "file_size": 203597,
-        "sha256": "b20c60c41a6b9b2dcbe53dd1ddbf375b24f7618db48005d76163f762d16eb1b0",
-        "cloud_path": "data_store/北京/专业录取分数_北京_2026_20260815.xlsx"
+        "file_size": 312416,
+        "sha256": "bba7b4f76033e6ea3b575153dd0146f0d271d3049103b3e240a360078f804e16",
+        "cloud_path": "data_store/北京/专业录取分数_北京_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "专业录取分数_北京_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 21852,
-        "sha256": "ac9a64c96a8f4ab108761c1e763ca333954a1649838e9b1c1b97e1b1b26f1a72",
+        "file_size": 17975,
+        "sha256": "4d15a2a56c39dc89ea954c73efe72f8278d75fa09385ac40073863e236907073",
         "cloud_path": "samples/北京/专业录取分数_北京_2026_样例.xlsx"
       }
     },
@@ -2056,7 +2112,7 @@
     {
       "sample_id": "报考师专家版联表_北京_2026_样例",
       "source": {
-        "file_name": "报考师专家版联表_北京_2026_20260816.xlsx",
+        "file_name": "报考师专家版联表_北京_2026_20261227.xlsx",
         "data_type": "expert-linked",
         "province_codes": [
           "beijing"
@@ -2069,15 +2125,15 @@
         ],
         "row_count": 6084,
         "column_count": 46,
-        "file_size": 1183223,
-        "sha256": "dcb83c37797d954712f7aaf522960563283cc5849175d6615c2e7205aee2d5b7",
-        "cloud_path": "data_store/北京/报考师专家版联表_北京_2026_20260816.xlsx"
+        "file_size": 1189601,
+        "sha256": "6e471b977ac49ef029dee35eed2f7d9a283ff42f960a9be18a26bb3e5e0d8c60",
+        "cloud_path": "data_store/北京/报考师专家版联表_北京_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "报考师专家版联表_北京_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 35217,
-        "sha256": "ef001fe12472928d7d5d7dcead65de8b15175b3e5858f4ab8010dc47a0195c19",
+        "file_size": 30628,
+        "sha256": "1d368ba03b6f0c3eb36c069e340fb1893af9d61193a5b628f4ac000c968a8196",
         "cloud_path": "samples/北京/报考师专家版联表_北京_2026_样例.xlsx"
       }
     },
@@ -2420,7 +2476,7 @@
     {
       "sample_id": "院校录取分数_北京_2026_样例",
       "source": {
-        "file_name": "院校录取分数_北京_2026_20260815.xlsx",
+        "file_name": "院校录取分数_北京_2026_20261227.xlsx",
         "data_type": "college-score",
         "province_codes": [
           "beijing"
@@ -2431,17 +2487,17 @@
         "years": [
           "2026"
         ],
-        "row_count": 1597,
+        "row_count": 1702,
         "column_count": 17,
-        "file_size": 121472,
-        "sha256": "39ac464a1a7fb963dd17280e185360fde11c9fc4c7a29d124bb8c9b25c001b5e",
-        "cloud_path": "data_store/北京/院校录取分数_北京_2026_20260815.xlsx"
+        "file_size": 129687,
+        "sha256": "6b8c6b0d2cb3b995419a5b7ff69b2c234f52fb2cea72a32989cff12971d0905a",
+        "cloud_path": "data_store/北京/院校录取分数_北京_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "院校录取分数_北京_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 13708,
-        "sha256": "1745586a6622309bc8f813400d28dcf3081d41c0c12530c5157272035b936140",
+        "file_size": 13709,
+        "sha256": "c26e8551ecb1637dfdb76cb4cb0a1b05ecffd6732133ebdbc8bd9eafab997492",
         "cloud_path": "samples/北京/院校录取分数_北京_2026_样例.xlsx"
       }
     },
@@ -2755,7 +2811,7 @@
     {
       "sample_id": "招生计划_吉林_2026_样例",
       "source": {
-        "file_name": "招生计划_吉林_2026_20260815.xlsx",
+        "file_name": "招生计划_吉林_2026_20261227.xlsx",
         "data_type": "enrollment-plan",
         "province_codes": [
           "jilin"
@@ -2768,15 +2824,15 @@
         ],
         "row_count": 20472,
         "column_count": 15,
-        "file_size": 1561253,
-        "sha256": "e56379f6aa0d84147f54efea31ec13d5c864afce743f975751e6cc1f41d455dd",
-        "cloud_path": "data_store/吉林/招生计划_吉林_2026_20260815.xlsx"
+        "file_size": 1564968,
+        "sha256": "5c87defc5d568ff3757fc19b56cc40f49c749f2a802b4bd9705a6d7ea123c919",
+        "cloud_path": "data_store/吉林/招生计划_吉林_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "招生计划_吉林_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 15860,
-        "sha256": "834c0bf0ab9267ecaac2128083bd07dd310de4fa8529015584fcf7740db350e4",
+        "file_size": 19266,
+        "sha256": "d3bc910e67fe0972b818dd7d154c1614bcd6646bbf1d3355888ae2d6305a7707",
         "cloud_path": "samples/吉林/招生计划_吉林_2026_样例.xlsx"
       }
     },
@@ -3173,6 +3229,34 @@
       }
     },
     {
+      "sample_id": "专业录取分数_四川_2026_样例",
+      "source": {
+        "file_name": "专业录取分数_四川_2026_20261227.xlsx",
+        "data_type": "major-score",
+        "province_codes": [
+          "sichuan"
+        ],
+        "province_names": [
+          "四川"
+        ],
+        "years": [
+          "2026"
+        ],
+        "row_count": 9422,
+        "column_count": 20,
+        "file_size": 988396,
+        "sha256": "de6b63cb979c2566be4ca13c5d6172a899ddb70b85b09ccb2816cd3decd0c192",
+        "cloud_path": "data_store/四川/专业录取分数_四川_2026_20261227.xlsx"
+      },
+      "sample": {
+        "file_name": "专业录取分数_四川_2026_样例.xlsx",
+        "row_count": 100,
+        "file_size": 17187,
+        "sha256": "42597536dcc2a18e9c31512764b053a78fc23f1203f03e39a9614678ee25700f",
+        "cloud_path": "samples/四川/专业录取分数_四川_2026_样例.xlsx"
+      }
+    },
+    {
       "sample_id": "历年一分一段_四川_历年_样例",
       "source": {
         "file_name": "历年一分一段_四川_历年_20260815.xlsx",
@@ -3259,7 +3343,7 @@
     {
       "sample_id": "报考师专家版联表_四川_2026_样例",
       "source": {
-        "file_name": "报考师专家版联表_四川_2026_20260816.xlsx",
+        "file_name": "报考师专家版联表_四川_2026_20261227.xlsx",
         "data_type": "expert-linked",
         "province_codes": [
           "sichuan"
@@ -3272,15 +3356,15 @@
         ],
         "row_count": 51878,
         "column_count": 46,
-        "file_size": 9482415,
-        "sha256": "7a01bc18af022612ff988f0e745db308ae916e2e19f7986fb946b846ddf3d91b",
-        "cloud_path": "data_store/四川/报考师专家版联表_四川_2026_20260816.xlsx"
+        "file_size": 9440069,
+        "sha256": "66c600e82479bbba423882833166d50ba1f7c263f04e4c1acb1826e478f07170",
+        "cloud_path": "data_store/四川/报考师专家版联表_四川_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "报考师专家版联表_四川_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 31208,
-        "sha256": "4acb0ba14efe4ebaebe71d96f6d5a6f22583c8028848ddd1a8ec1e25354f1365",
+        "file_size": 31435,
+        "sha256": "dd675de7d5abf3591457534ae65d38a98bfd05f78a9f47f68a81593619347dc4",
         "cloud_path": "samples/四川/报考师专家版联表_四川_2026_样例.xlsx"
       }
     },
@@ -3621,6 +3705,34 @@
       }
     },
     {
+      "sample_id": "院校录取分数_四川_2026_样例",
+      "source": {
+        "file_name": "院校录取分数_四川_2026_20261227.xlsx",
+        "data_type": "college-score",
+        "province_codes": [
+          "sichuan"
+        ],
+        "province_names": [
+          "四川"
+        ],
+        "years": [
+          "2026"
+        ],
+        "row_count": 5476,
+        "column_count": 17,
+        "file_size": 409627,
+        "sha256": "ce02ee74d620fead3d43dc05ebc64e3ec7d29036326cb4e34244798467e49c85",
+        "cloud_path": "data_store/四川/院校录取分数_四川_2026_20261227.xlsx"
+      },
+      "sample": {
+        "file_name": "院校录取分数_四川_2026_样例.xlsx",
+        "row_count": 100,
+        "file_size": 14392,
+        "sha256": "4c0bd7f6decdf4d6f5667c97d2698ef9d3a577eb6953da1d677cb804947ad56d",
+        "cloud_path": "samples/四川/院校录取分数_四川_2026_样例.xlsx"
+      }
+    },
+    {
       "sample_id": "专业录取分数_天津_2022_样例",
       "source": {
         "file_name": "专业录取分数_天津_2022_20260815.xlsx",
@@ -3735,7 +3847,7 @@
     {
       "sample_id": "专业录取分数_天津_2026_样例",
       "source": {
-        "file_name": "专业录取分数_天津_2026_20260815.xlsx",
+        "file_name": "专业录取分数_天津_2026_20261227.xlsx",
         "data_type": "major-score",
         "province_codes": [
           "tianjin"
@@ -3746,17 +3858,17 @@
         "years": [
           "2026"
         ],
-        "row_count": 1284,
+        "row_count": 3881,
         "column_count": 20,
-        "file_size": 156932,
-        "sha256": "8f4dda3e2f83a0b3d46fa1f45a10fb8694f9f930a0419640fb60b9f9ec881949",
-        "cloud_path": "data_store/天津/专业录取分数_天津_2026_20260815.xlsx"
+        "file_size": 426006,
+        "sha256": "3efb5107dce614bad1a511edc757a6dca1d10d16528666bd3e82dedaa9e37198",
+        "cloud_path": "data_store/天津/专业录取分数_天津_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "专业录取分数_天津_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 21324,
-        "sha256": "b398d15144e3b511ca79ec7c15a7248a661fb9f877077b6ac960f4d3c6515343",
+        "file_size": 17374,
+        "sha256": "f7bab1ffd8c250b2bf75b4a0f4683a6b1fa3159c9ad225dfc6632a1334b49d73",
         "cloud_path": "samples/天津/专业录取分数_天津_2026_样例.xlsx"
       }
     },
@@ -3844,7 +3956,7 @@
     {
       "sample_id": "报考师专家版联表_天津_2026_样例",
       "source": {
-        "file_name": "报考师专家版联表_天津_2026_20260816.xlsx",
+        "file_name": "报考师专家版联表_天津_2026_20261227.xlsx",
         "data_type": "expert-linked",
         "province_codes": [
           "tianjin"
@@ -3857,15 +3969,15 @@
         ],
         "row_count": 13443,
         "column_count": 46,
-        "file_size": 2494660,
-        "sha256": "f845c057ff61bace6d424f31d8ee62bbd8eaa5a179a68813ee9d3525991f2ab0",
-        "cloud_path": "data_store/天津/报考师专家版联表_天津_2026_20260816.xlsx"
+        "file_size": 2508360,
+        "sha256": "d9b1d8c61705ac109301345e8a8f272b69cb7602daf6470d304517c22f171823",
+        "cloud_path": "data_store/天津/报考师专家版联表_天津_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "报考师专家版联表_天津_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 34134,
-        "sha256": "3936d6a450f4af99a6c12d8fe7484d0df83057f0e1c06ab85c42291cffd4999f",
+        "file_size": 30334,
+        "sha256": "ba60bc3a128d4ea6dc019eea5dbad42dc4229477335869addda71a87615358e3",
         "cloud_path": "samples/天津/报考师专家版联表_天津_2026_样例.xlsx"
       }
     },
@@ -4346,6 +4458,34 @@
       }
     },
     {
+      "sample_id": "专业录取分数_宁夏_2026_样例",
+      "source": {
+        "file_name": "专业录取分数_宁夏_2026_20261227.xlsx",
+        "data_type": "major-score",
+        "province_codes": [
+          "ningxia"
+        ],
+        "province_names": [
+          "宁夏"
+        ],
+        "years": [
+          "2026"
+        ],
+        "row_count": 2676,
+        "column_count": 20,
+        "file_size": 278862,
+        "sha256": "0d58c67be46f34ce3f27952ed1a217fe2259c45963fd58ce46cb30af6b532837",
+        "cloud_path": "data_store/宁夏/专业录取分数_宁夏_2026_20261227.xlsx"
+      },
+      "sample": {
+        "file_name": "专业录取分数_宁夏_2026_样例.xlsx",
+        "row_count": 100,
+        "file_size": 18330,
+        "sha256": "daab8b690c92c276ff4248ccc3cedadd5ff2541dafdda13f8c510d888b851959",
+        "cloud_path": "samples/宁夏/专业录取分数_宁夏_2026_样例.xlsx"
+      }
+    },
+    {
       "sample_id": "历年一分一段_宁夏_历年_样例",
       "source": {
         "file_name": "历年一分一段_宁夏_历年_20260815.xlsx",
@@ -4431,7 +4571,7 @@
     {
       "sample_id": "报考师专家版联表_宁夏_2026_样例",
       "source": {
-        "file_name": "报考师专家版联表_宁夏_2026_20260816.xlsx",
+        "file_name": "报考师专家版联表_宁夏_2026_20261227.xlsx",
         "data_type": "expert-linked",
         "province_codes": [
           "ningxia"
@@ -4444,15 +4584,15 @@
         ],
         "row_count": 14638,
         "column_count": 46,
-        "file_size": 2709003,
-        "sha256": "584b97f4d918026b06add28b102227349a14ee34926efa0c175a01c87cb33670",
-        "cloud_path": "data_store/宁夏/报考师专家版联表_宁夏_2026_20260816.xlsx"
+        "file_size": 2709144,
+        "sha256": "5eb5174368f6d30598bc34deb13cb6deae91fc820d347c0183dfbf378dc74af0",
+        "cloud_path": "data_store/宁夏/报考师专家版联表_宁夏_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "报考师专家版联表_宁夏_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 31704,
-        "sha256": "6635fe1b92a7cb6ac915be4398d9973b60b7b742ecd85dea8ce08dbb5e9567fb",
+        "file_size": 30437,
+        "sha256": "4a9ff31596fd0a692f2defd81750768a3dc5396992f75dff37a53c1bc223c986",
         "cloud_path": "samples/宁夏/报考师专家版联表_宁夏_2026_样例.xlsx"
       }
     },
@@ -4793,6 +4933,34 @@
       }
     },
     {
+      "sample_id": "院校录取分数_宁夏_2026_样例",
+      "source": {
+        "file_name": "院校录取分数_宁夏_2026_20261227.xlsx",
+        "data_type": "college-score",
+        "province_codes": [
+          "ningxia"
+        ],
+        "province_names": [
+          "宁夏"
+        ],
+        "years": [
+          "2026"
+        ],
+        "row_count": 933,
+        "column_count": 17,
+        "file_size": 78032,
+        "sha256": "86da54f9171747e33c0769cd5408a7a8b1036311c193a408cb1a5820d693558a",
+        "cloud_path": "data_store/宁夏/院校录取分数_宁夏_2026_20261227.xlsx"
+      },
+      "sample": {
+        "file_name": "院校录取分数_宁夏_2026_样例.xlsx",
+        "row_count": 100,
+        "file_size": 14268,
+        "sha256": "940eebdeaff453519fb1677a5be1204628f274ae94718b8fea2d026eb2743812",
+        "cloud_path": "samples/宁夏/院校录取分数_宁夏_2026_样例.xlsx"
+      }
+    },
+    {
       "sample_id": "专业录取分数_安徽_2022_样例",
       "source": {
         "file_name": "专业录取分数_安徽_2022_20260815.xlsx",
@@ -4905,6 +5073,34 @@
       }
     },
     {
+      "sample_id": "专业录取分数_安徽_2026_样例",
+      "source": {
+        "file_name": "专业录取分数_安徽_2026_20261227.xlsx",
+        "data_type": "major-score",
+        "province_codes": [
+          "anhui"
+        ],
+        "province_names": [
+          "安徽"
+        ],
+        "years": [
+          "2026"
+        ],
+        "row_count": 9727,
+        "column_count": 20,
+        "file_size": 1018111,
+        "sha256": "581dd25f4988fc16fac6d1e1d538c31e309bf1752bcd0240e49ad9718ce78320",
+        "cloud_path": "data_store/安徽/专业录取分数_安徽_2026_20261227.xlsx"
+      },
+      "sample": {
+        "file_name": "专业录取分数_安徽_2026_样例.xlsx",
+        "row_count": 100,
+        "file_size": 17889,
+        "sha256": "d97956dc505e35bfdb41f02e5fd100c188225a5c4e55fb752bbdf277a84d714d",
+        "cloud_path": "samples/安徽/专业录取分数_安徽_2026_样例.xlsx"
+      }
+    },
+    {
       "sample_id": "历年一分一段_安徽_历年_样例",
       "source": {
         "file_name": "历年一分一段_安徽_历年_20260815.xlsx",
@@ -4991,7 +5187,7 @@
     {
       "sample_id": "报考师专家版联表_安徽_2026_样例",
       "source": {
-        "file_name": "报考师专家版联表_安徽_2026_20260816.xlsx",
+        "file_name": "报考师专家版联表_安徽_2026_20261227.xlsx",
         "data_type": "expert-linked",
         "province_codes": [
           "anhui"
@@ -5004,15 +5200,15 @@
         ],
         "row_count": 46090,
         "column_count": 46,
-        "file_size": 7974141,
-        "sha256": "27015f540333af46bd6b7eac4479a3ed1efc644703f2089593a3be6287357372",
-        "cloud_path": "data_store/安徽/报考师专家版联表_安徽_2026_20260816.xlsx"
+        "file_size": 8209316,
+        "sha256": "97111998852cbe3477b9c508fbc2e3264f29da0cb17e438c499a57c49e63487c",
+        "cloud_path": "data_store/安徽/报考师专家版联表_安徽_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "报考师专家版联表_安徽_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 29325,
-        "sha256": "6f7fad670d651260001abf0d0eb0363ff4a158c4e07bf12724558359cb69148a",
+        "file_size": 31814,
+        "sha256": "0549a2a2942b902a0e3e860a9098c1a133022915fa542b7db2c5acfe25fc3d87",
         "cloud_path": "samples/安徽/报考师专家版联表_安徽_2026_样例.xlsx"
       }
     },
@@ -5353,6 +5549,34 @@
       }
     },
     {
+      "sample_id": "院校录取分数_安徽_2026_样例",
+      "source": {
+        "file_name": "院校录取分数_安徽_2026_20261227.xlsx",
+        "data_type": "college-score",
+        "province_codes": [
+          "anhui"
+        ],
+        "province_names": [
+          "安徽"
+        ],
+        "years": [
+          "2026"
+        ],
+        "row_count": 8466,
+        "column_count": 17,
+        "file_size": 627755,
+        "sha256": "c0fd5f47fd0a94f089f6699d65e55b3c36cdc46fda59bcfb3b7359c6b1c9295a",
+        "cloud_path": "data_store/安徽/院校录取分数_安徽_2026_20261227.xlsx"
+      },
+      "sample": {
+        "file_name": "院校录取分数_安徽_2026_样例.xlsx",
+        "row_count": 100,
+        "file_size": 14080,
+        "sha256": "15781d6caa6e710eaf30033faf13a454371fc09e7b570fdea8ec9f20ceedec48",
+        "cloud_path": "samples/安徽/院校录取分数_安徽_2026_样例.xlsx"
+      }
+    },
+    {
       "sample_id": "专业录取分数_山东_2022_样例",
       "source": {
         "file_name": "专业录取分数_山东_2022_20260816.xlsx",
@@ -5467,7 +5691,7 @@
     {
       "sample_id": "专业录取分数_山东_2026_样例",
       "source": {
-        "file_name": "专业录取分数_山东_2026_20260816.xlsx",
+        "file_name": "专业录取分数_山东_2026_20261227.xlsx",
         "data_type": "major-score",
         "province_codes": [
           "shandong"
@@ -5478,17 +5702,17 @@
         "years": [
           "2026"
         ],
-        "row_count": 37449,
+        "row_count": 38468,
         "column_count": 19,
-        "file_size": 3456735,
-        "sha256": "7764a4ca86585f283ca5e609553e4cc52f5c388df40792fad5bd93d25f9f67f0",
-        "cloud_path": "data_store/山东/专业录取分数_山东_2026_20260816.xlsx"
+        "file_size": 3543797,
+        "sha256": "dd50411ed50c7a6f393f2e733006621e2f6ec035f8fb0481557441d6455dcbc1",
+        "cloud_path": "data_store/山东/专业录取分数_山东_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "专业录取分数_山东_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 17555,
-        "sha256": "cb1ce44a51cfca2b4e7ada42323a0a802a0a93920c23fcf362ba513265468fc0",
+        "file_size": 17556,
+        "sha256": "17c962c5561d38b7bcbe95a2d1e39485b88e5131e49d75dba15197dd4b20d051",
         "cloud_path": "samples/山东/专业录取分数_山东_2026_样例.xlsx"
       }
     },
@@ -5943,7 +6167,7 @@
     {
       "sample_id": "院校录取分数_山东_2026_样例",
       "source": {
-        "file_name": "院校录取分数_山东_2026_20260816.xlsx",
+        "file_name": "院校录取分数_山东_2026_20261227.xlsx",
         "data_type": "college-score",
         "province_codes": [
           "shandong"
@@ -5954,17 +6178,17 @@
         "years": [
           "2026"
         ],
-        "row_count": 2935,
+        "row_count": 3354,
         "column_count": 16,
-        "file_size": 225020,
-        "sha256": "399cf097221c78ec83adee9c8716cc2cb7efc494362b7954fdbe1f32bbfe9a72",
-        "cloud_path": "data_store/山东/院校录取分数_山东_2026_20260816.xlsx"
+        "file_size": 254719,
+        "sha256": "069692d2620f12afab26303ca27c71ac1c4298c06abb16e0a2f57b043e5c486c",
+        "cloud_path": "data_store/山东/院校录取分数_山东_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "院校录取分数_山东_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 13406,
-        "sha256": "520f6a5a41f93cfc4efdb41b89ca98d7349bfb13e72d5c22c390031d19b91eef",
+        "file_size": 13394,
+        "sha256": "e03fbd3e53e65c14d3d3a316cd1cb636b8a9863ed3440ffddae110667b9c8846",
         "cloud_path": "samples/山东/院校录取分数_山东_2026_样例.xlsx"
       }
     },
@@ -6083,7 +6307,7 @@
     {
       "sample_id": "专业录取分数_山西_2026_样例",
       "source": {
-        "file_name": "专业录取分数_山西_2026_20260815.xlsx",
+        "file_name": "专业录取分数_山西_2026_20261227.xlsx",
         "data_type": "major-score",
         "province_codes": [
           "shanxi"
@@ -6094,17 +6318,17 @@
         "years": [
           "2026"
         ],
-        "row_count": 2859,
+        "row_count": 10097,
         "column_count": 20,
-        "file_size": 325913,
-        "sha256": "bcae3cc14d41ca7323b618596203e31ae302c2cf9ec41be83b531fa21667833f",
-        "cloud_path": "data_store/山西/专业录取分数_山西_2026_20260815.xlsx"
+        "file_size": 1064979,
+        "sha256": "a7c8355379816434f1bc56e90cdda340046e807324823e28c4eab39c80c99419",
+        "cloud_path": "data_store/山西/专业录取分数_山西_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "专业录取分数_山西_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 20635,
-        "sha256": "67394839daf9f88ac305df0c1ea38b57e4ae06c637d6109b90364b71ca3dff91",
+        "file_size": 19588,
+        "sha256": "6301e42842a8bb26763add64ce9a47f983e3dd7df1e38cd6fe3c46a31675e2cb",
         "cloud_path": "samples/山西/专业录取分数_山西_2026_样例.xlsx"
       }
     },
@@ -6194,7 +6418,7 @@
     {
       "sample_id": "报考师专家版联表_山西_2026_样例",
       "source": {
-        "file_name": "报考师专家版联表_山西_2026_20260816.xlsx",
+        "file_name": "报考师专家版联表_山西_2026_20261227.xlsx",
         "data_type": "expert-linked",
         "province_codes": [
           "shanxi"
@@ -6207,15 +6431,15 @@
         ],
         "row_count": 34201,
         "column_count": 46,
-        "file_size": 6153202,
-        "sha256": "b296d1689fa06ad8721c5e4fa186b5df089028673760dba75982e717ae70d37f",
-        "cloud_path": "data_store/山西/报考师专家版联表_山西_2026_20260816.xlsx"
+        "file_size": 6216477,
+        "sha256": "ec08eab59eca63f0d45776408c770610891c3864001a53588618c29ff4d4ddb6",
+        "cloud_path": "data_store/山西/报考师专家版联表_山西_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "报考师专家版联表_山西_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 33833,
-        "sha256": "0223bd5afe7f1f30b87a7271ec66940789fbe97f5326e54bef7278defa4a8171",
+        "file_size": 30918,
+        "sha256": "0aa821d1f5ffcb3ddd794c7ab656c235b8c32c11c63069cf7635e062b6faa630",
         "cloud_path": "samples/山西/报考师专家版联表_山西_2026_样例.xlsx"
       }
     },
@@ -6278,7 +6502,7 @@
     {
       "sample_id": "招生计划_山西_2026_样例",
       "source": {
-        "file_name": "招生计划_山西_2026_20260815.xlsx",
+        "file_name": "招生计划_山西_2026_20261227.xlsx",
         "data_type": "enrollment-plan",
         "province_codes": [
           "shanxi"
@@ -6291,15 +6515,15 @@
         ],
         "row_count": 34201,
         "column_count": 15,
-        "file_size": 2516024,
-        "sha256": "01c6844e8e4e7b6b2484ff1193f31f32a41313f58722d4237cfcaa8b09137cef",
-        "cloud_path": "data_store/山西/招生计划_山西_2026_20260815.xlsx"
+        "file_size": 2515927,
+        "sha256": "7db466a46bcbcf985becaac589f06f1dcaf841c08f46ebbbea9c9d8cb90733e0",
+        "cloud_path": "data_store/山西/招生计划_山西_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "招生计划_山西_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 16526,
-        "sha256": "17b095699c23e594763a8ee40c2d97f7a99ba7d295e45368c96dfdba21863744",
+        "file_size": 16527,
+        "sha256": "64ff1adb83d8004aacb36c0b9cecc93f6aa68cdcc48b8047c92594cc6d8eb704",
         "cloud_path": "samples/山西/招生计划_山西_2026_样例.xlsx"
       }
     },
@@ -6558,7 +6782,7 @@
     {
       "sample_id": "院校录取分数_山西_2026_样例",
       "source": {
-        "file_name": "院校录取分数_山西_2026_20260815.xlsx",
+        "file_name": "院校录取分数_山西_2026_20261227.xlsx",
         "data_type": "college-score",
         "province_codes": [
           "shanxi"
@@ -6569,17 +6793,17 @@
         "years": [
           "2026"
         ],
-        "row_count": 6302,
+        "row_count": 8660,
         "column_count": 17,
-        "file_size": 452751,
-        "sha256": "2b23432cbd3f5105fb4ece9d910744303d43c72aa6fd6dd6755468d371a5bd75",
-        "cloud_path": "data_store/山西/院校录取分数_山西_2026_20260815.xlsx"
+        "file_size": 627317,
+        "sha256": "af51b8165245b423de47555ba4a76602e764203a4904d4b895fc6298edb80cb9",
+        "cloud_path": "data_store/山西/院校录取分数_山西_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "院校录取分数_山西_2026_样例.xlsx",
         "row_count": 100,
         "file_size": 13483,
-        "sha256": "05ae8b948af543ca4ed34357f5ae8d2bd81da3e6d55b1e1f1e88b35f0722f850",
+        "sha256": "6a71507a0ed4cb3ae5067ca7de5ed643efdbc6bd386ec678c727f6b9069ac26e",
         "cloud_path": "samples/山西/院校录取分数_山西_2026_样例.xlsx"
       }
     },
@@ -6698,7 +6922,7 @@
     {
       "sample_id": "专业录取分数_广东_2026_样例",
       "source": {
-        "file_name": "专业录取分数_广东_2026_20260815.xlsx",
+        "file_name": "专业录取分数_广东_2026_20261227.xlsx",
         "data_type": "major-score",
         "province_codes": [
           "guangdong"
@@ -6709,17 +6933,17 @@
         "years": [
           "2026"
         ],
-        "row_count": 2960,
+        "row_count": 8452,
         "column_count": 20,
-        "file_size": 335827,
-        "sha256": "f1d0d84044e925b0fdc009ea467b4ddb01dc1a0b5bf1728c6175fe9b44c0e22a",
-        "cloud_path": "data_store/广东/专业录取分数_广东_2026_20260815.xlsx"
+        "file_size": 926085,
+        "sha256": "3aa2d520866e62a5fd4518abf0587077a11c856f416f147b7aa2bb923a854852",
+        "cloud_path": "data_store/广东/专业录取分数_广东_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "专业录取分数_广东_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 19928,
-        "sha256": "30784d2c2139cf1785bc7ed9697b91849a9c72ad88caf8ea723b39b090ac5795",
+        "file_size": 18370,
+        "sha256": "7dfd965d504a785d81c2a58b93b36ba15c6beb359a9b1e3f671e99a0f7ec7437",
         "cloud_path": "samples/广东/专业录取分数_广东_2026_样例.xlsx"
       }
     },
@@ -6810,7 +7034,7 @@
     {
       "sample_id": "报考师专家版联表_广东_2026_样例",
       "source": {
-        "file_name": "报考师专家版联表_广东_2026_20260816.xlsx",
+        "file_name": "报考师专家版联表_广东_2026_20261227.xlsx",
         "data_type": "expert-linked",
         "province_codes": [
           "guangdong"
@@ -6823,15 +7047,15 @@
         ],
         "row_count": 37076,
         "column_count": 46,
-        "file_size": 6744631,
-        "sha256": "cb88872901370d4d0f3dab784a25d6a90fd4ef10460173a9cada9c85dbf1f8f6",
-        "cloud_path": "data_store/广东/报考师专家版联表_广东_2026_20260816.xlsx"
+        "file_size": 6778002,
+        "sha256": "af705fe467d2ca3c4d7007a6091976c6e96c6fbfac3fc51b6017696cc89eb123",
+        "cloud_path": "data_store/广东/报考师专家版联表_广东_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "报考师专家版联表_广东_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 34084,
-        "sha256": "f3e85a5c99512dfdb8503a95889cb7a6047310aa30a93aa4cc01ed61bd4608a6",
+        "file_size": 31318,
+        "sha256": "0706fdd691e7161c9e6710a0c718e6d623248cdd942411b7758a96f420f4d336",
         "cloud_path": "samples/广东/报考师专家版联表_广东_2026_样例.xlsx"
       }
     },
@@ -7174,7 +7398,7 @@
     {
       "sample_id": "院校录取分数_广东_2026_样例",
       "source": {
-        "file_name": "院校录取分数_广东_2026_20260815.xlsx",
+        "file_name": "院校录取分数_广东_2026_20261227.xlsx",
         "data_type": "college-score",
         "province_codes": [
           "guangdong"
@@ -7187,15 +7411,15 @@
         ],
         "row_count": 8630,
         "column_count": 17,
-        "file_size": 629502,
-        "sha256": "933137dc76cd4f5a29da31071010e864acefbb9314655f3bfcc505740e4bae9d",
-        "cloud_path": "data_store/广东/院校录取分数_广东_2026_20260815.xlsx"
+        "file_size": 629630,
+        "sha256": "c51aa49a7af8345e18baf6b2346353fe8ecdb06b6d25bba43201a00c1e127fbe",
+        "cloud_path": "data_store/广东/院校录取分数_广东_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "院校录取分数_广东_2026_样例.xlsx",
         "row_count": 100,
         "file_size": 13797,
-        "sha256": "5923f923c06f52382ac0fc046b1c2f037545b7401aa18da4ee9b2e9fe684a3c2",
+        "sha256": "dd6ff4ab3462babfe2fd0dcc9dbc8f90c7daaf880d5685d9ed7db47e28a5e724",
         "cloud_path": "samples/广东/院校录取分数_广东_2026_样例.xlsx"
       }
     },
@@ -7314,7 +7538,7 @@
     {
       "sample_id": "专业录取分数_广西_2026_样例",
       "source": {
-        "file_name": "专业录取分数_广西_2026_20260815.xlsx",
+        "file_name": "专业录取分数_广西_2026_20261227.xlsx",
         "data_type": "major-score",
         "province_codes": [
           "guangxi"
@@ -7325,17 +7549,17 @@
         "years": [
           "2026"
         ],
-        "row_count": 2324,
+        "row_count": 9227,
         "column_count": 20,
-        "file_size": 270137,
-        "sha256": "d19a774c068d0014bbdeb995ae81b71953322e058739f411dfb67ba474cd0cf0",
-        "cloud_path": "data_store/广西/专业录取分数_广西_2026_20260815.xlsx"
+        "file_size": 977788,
+        "sha256": "910be888ce4e810e46887ce9d9c9feff98cec5fc0f4cbff92bd800d4b85c2fbe",
+        "cloud_path": "data_store/广西/专业录取分数_广西_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "专业录取分数_广西_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 20552,
-        "sha256": "71b43a02178b44d5e8d131b0d4a55c0b08fc72d1f9dbfa0b5a1a7582fe6961a0",
+        "file_size": 18527,
+        "sha256": "f97f2e55af896b092cfa613e225daf1f183aa4572628f4aab9fc48f4fa66c440",
         "cloud_path": "samples/广西/专业录取分数_广西_2026_样例.xlsx"
       }
     },
@@ -7426,7 +7650,7 @@
     {
       "sample_id": "报考师专家版联表_广西_2026_样例",
       "source": {
-        "file_name": "报考师专家版联表_广西_2026_20260816.xlsx",
+        "file_name": "报考师专家版联表_广西_2026_20261227.xlsx",
         "data_type": "expert-linked",
         "province_codes": [
           "guangxi"
@@ -7439,15 +7663,15 @@
         ],
         "row_count": 39615,
         "column_count": 46,
-        "file_size": 7215173,
-        "sha256": "c37ee449169f98e4797b45a54887bd541f8ff3ff07f595cc176c53f32e24dcea",
-        "cloud_path": "data_store/广西/报考师专家版联表_广西_2026_20260816.xlsx"
+        "file_size": 7264079,
+        "sha256": "abefdc696fac80a8282a92ddf5d85e3c295d798f7b8098150539fe294e9265b0",
+        "cloud_path": "data_store/广西/报考师专家版联表_广西_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "报考师专家版联表_广西_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 34515,
-        "sha256": "14b203ad0cb7c74472bb97919b69ed70886e61e6de1966453ba06617f9142322",
+        "file_size": 30910,
+        "sha256": "0e76bde186c1480ce74ef780869b44e8bb6e2bb39af549171b79ff9535e7a176",
         "cloud_path": "samples/广西/报考师专家版联表_广西_2026_样例.xlsx"
       }
     },
@@ -7790,7 +8014,7 @@
     {
       "sample_id": "院校录取分数_广西_2026_样例",
       "source": {
-        "file_name": "院校录取分数_广西_2026_20260815.xlsx",
+        "file_name": "院校录取分数_广西_2026_20261227.xlsx",
         "data_type": "college-score",
         "province_codes": [
           "guangxi"
@@ -7801,17 +8025,17 @@
         "years": [
           "2026"
         ],
-        "row_count": 6051,
+        "row_count": 8025,
         "column_count": 17,
-        "file_size": 436898,
-        "sha256": "734f68df71e9a7b74e8e50c205f96416053be4a087b957a21a3864b6a52479ba",
-        "cloud_path": "data_store/广西/院校录取分数_广西_2026_20260815.xlsx"
+        "file_size": 585908,
+        "sha256": "e3da7c2bdd1d1854d62003bcac6c8d095e20e49ab93ec3cfa028234cfb048084",
+        "cloud_path": "data_store/广西/院校录取分数_广西_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "院校录取分数_广西_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 13644,
-        "sha256": "29c26ef7505cd019e4a2087e6930ce5775c261c014febe51f0ee987a5977b607",
+        "file_size": 13795,
+        "sha256": "cc07c4a6305b569fd436fc47fd5cdf73db8f42a8b0fc205c82bb23aa1d9347a9",
         "cloud_path": "samples/广西/院校录取分数_广西_2026_样例.xlsx"
       }
     },
@@ -7928,9 +8152,37 @@
       }
     },
     {
+      "sample_id": "专业录取分数_新疆_2026_样例",
+      "source": {
+        "file_name": "专业录取分数_新疆_2026_20261227.xlsx",
+        "data_type": "major-score",
+        "province_codes": [
+          "xinjiang"
+        ],
+        "province_names": [
+          "新疆"
+        ],
+        "years": [
+          "2026"
+        ],
+        "row_count": 3477,
+        "column_count": 19,
+        "file_size": 328549,
+        "sha256": "7c19eadf02596066d327cc1bd57cb76129ed881809c48ad6969f0878d25dde29",
+        "cloud_path": "data_store/新疆/专业录取分数_新疆_2026_20261227.xlsx"
+      },
+      "sample": {
+        "file_name": "专业录取分数_新疆_2026_样例.xlsx",
+        "row_count": 100,
+        "file_size": 16571,
+        "sha256": "d9812f36cb5291e6174cac41e2dffee7bd94879bdb12c3debcbfc43589195f99",
+        "cloud_path": "samples/新疆/专业录取分数_新疆_2026_样例.xlsx"
+      }
+    },
+    {
       "sample_id": "历年一分一段_新疆_历年_样例",
       "source": {
-        "file_name": "历年一分一段_新疆_历年_20260815.xlsx",
+        "file_name": "历年一分一段_新疆_历年_20261227.xlsx",
         "data_type": "score-rank",
         "province_codes": [
           "xinjiang"
@@ -7947,26 +8199,27 @@
           "2022",
           "2023",
           "2024",
-          "2025"
+          "2025",
+          "2026"
         ],
-        "row_count": 12063,
+        "row_count": 13127,
         "column_count": 6,
-        "file_size": 359272,
-        "sha256": "ee72ea35c8059c091c34a4ab9ba8ed23e0aa7563161b7eaed608253de48ee988",
-        "cloud_path": "data_store/新疆/历年一分一段_新疆_历年_20260815.xlsx"
+        "file_size": 390111,
+        "sha256": "a751b7648e3e9aa65cc7b9ab0ff361293df73236a70c38f3fb739cf4fde9545e",
+        "cloud_path": "data_store/新疆/历年一分一段_新疆_历年_20261227.xlsx"
       },
       "sample": {
         "file_name": "历年一分一段_新疆_历年_样例.xlsx",
         "row_count": 100,
-        "file_size": 8759,
-        "sha256": "ffc1d0e8ce557eebd648ebbc4c69333599e939746bd8c3d7a6dc958a4ea4dbf4",
+        "file_size": 8852,
+        "sha256": "6d793d824ad3c6cbfeef531369bdf6406cccc4235f2797c19e816784011cd855",
         "cloud_path": "samples/新疆/历年一分一段_新疆_历年_样例.xlsx"
       }
     },
     {
       "sample_id": "历年高考批次线_新疆_历年_样例",
       "source": {
-        "file_name": "历年高考批次线_新疆_历年_20260815.xlsx",
+        "file_name": "历年高考批次线_新疆_历年_20261227.xlsx",
         "data_type": "batch-line",
         "province_codes": [
           "xinjiang"
@@ -7993,22 +8246,22 @@
         ],
         "row_count": 144,
         "column_count": 6,
-        "file_size": 9944,
-        "sha256": "82900f4b8205cc4813a77b2122dbcc18a41647c53a8ef02265c5087ce24927d6",
-        "cloud_path": "data_store/新疆/历年高考批次线_新疆_历年_20260815.xlsx"
+        "file_size": 9979,
+        "sha256": "33f74537fca292af3de7285a45c0f5008621ce9b2338bf028d26a916c053d8a5",
+        "cloud_path": "data_store/新疆/历年高考批次线_新疆_历年_20261227.xlsx"
       },
       "sample": {
         "file_name": "历年高考批次线_新疆_历年_样例.xlsx",
         "row_count": 100,
-        "file_size": 8828,
-        "sha256": "0c40547ea70a17e594501f5affff56c79ae0cfb02b1ef52dddba9d3909aca079",
+        "file_size": 8862,
+        "sha256": "a7a388857013317e433735505e3592d5d7896eedd5d8a12f9bf2583c4f021e25",
         "cloud_path": "samples/新疆/历年高考批次线_新疆_历年_样例.xlsx"
       }
     },
     {
       "sample_id": "报考师专家版联表_新疆_2026_样例",
       "source": {
-        "file_name": "报考师专家版联表_新疆_2026_20260816.xlsx",
+        "file_name": "报考师专家版联表_新疆_2026_20261227.xlsx",
         "data_type": "expert-linked",
         "province_codes": [
           "xinjiang"
@@ -8021,15 +8274,15 @@
         ],
         "row_count": 38615,
         "column_count": 45,
-        "file_size": 6669462,
-        "sha256": "2ca93eb73a43e42c27b4e5311827309ab8afdc4cea24cbd8a6ac1ca2bd7c30ce",
-        "cloud_path": "data_store/新疆/报考师专家版联表_新疆_2026_20260816.xlsx"
+        "file_size": 6648549,
+        "sha256": "05ebfad9972c0d07128d285735f156797f64c9145aa7480d4a5b5b27336417da",
+        "cloud_path": "data_store/新疆/报考师专家版联表_新疆_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "报考师专家版联表_新疆_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 30775,
-        "sha256": "a2f40fb06707a5f3d53d8f003720264a7c48411ddb8b70a5fe3eedfac1c2aa61",
+        "file_size": 28687,
+        "sha256": "916ce532bcae0699606e26d561a21590f076b1757fee6e10c0029ad7a6cf7d80",
         "cloud_path": "samples/新疆/报考师专家版联表_新疆_2026_样例.xlsx"
       }
     },
@@ -8120,7 +8373,7 @@
     {
       "sample_id": "院校录取分数_新疆_2017_样例",
       "source": {
-        "file_name": "院校录取分数_新疆_2017_20260816.xlsx",
+        "file_name": "院校录取分数_新疆_2017_20261227.xlsx",
         "data_type": "college-score",
         "province_codes": [
           "xinjiang"
@@ -8133,15 +8386,15 @@
         ],
         "row_count": 2561,
         "column_count": 16,
-        "file_size": 210309,
-        "sha256": "b24a3f4c37a9981c1ecf99b7ec4368b1783de7bd745ba05e1a5d307577e9b3f5",
-        "cloud_path": "data_store/新疆/院校录取分数_新疆_2017_20260816.xlsx"
+        "file_size": 210297,
+        "sha256": "771290ef6574d7264e52657fc33f32392610bc02c6e0ec1759a044ea0738c1cc",
+        "cloud_path": "data_store/新疆/院校录取分数_新疆_2017_20261227.xlsx"
       },
       "sample": {
         "file_name": "院校录取分数_新疆_2017_样例.xlsx",
         "row_count": 100,
-        "file_size": 14127,
-        "sha256": "1ec83d07a1c88e0c14e2a6f7bff5950cab5b6e2c7361dcdcefdf133e4e4e1249",
+        "file_size": 14116,
+        "sha256": "53e222fefb2d61e1bead6b3b8342860d30e7b57ff2364938c80e9b8ccd396d30",
         "cloud_path": "samples/新疆/院校录取分数_新疆_2017_样例.xlsx"
       }
     },
@@ -8370,6 +8623,34 @@
       }
     },
     {
+      "sample_id": "院校录取分数_新疆_2026_样例",
+      "source": {
+        "file_name": "院校录取分数_新疆_2026_20261227.xlsx",
+        "data_type": "college-score",
+        "province_codes": [
+          "xinjiang"
+        ],
+        "province_names": [
+          "新疆"
+        ],
+        "years": [
+          "2026"
+        ],
+        "row_count": 6554,
+        "column_count": 16,
+        "file_size": 506333,
+        "sha256": "9b8bbe88b9ed842531defaaa3fe632b9f7a3dabe7b1313034102599fb20c9ed7",
+        "cloud_path": "data_store/新疆/院校录取分数_新疆_2026_20261227.xlsx"
+      },
+      "sample": {
+        "file_name": "院校录取分数_新疆_2026_样例.xlsx",
+        "row_count": 100,
+        "file_size": 13717,
+        "sha256": "6ad191aeb0965d00f160b8b4b25fc7e817898968c90286d0e84618fb6075d465",
+        "cloud_path": "samples/新疆/院校录取分数_新疆_2026_样例.xlsx"
+      }
+    },
+    {
       "sample_id": "专业录取分数_江苏_2022_样例",
       "source": {
         "file_name": "专业录取分数_江苏_2022_20260815.xlsx",
@@ -8484,7 +8765,7 @@
     {
       "sample_id": "专业录取分数_江苏_2026_样例",
       "source": {
-        "file_name": "专业录取分数_江苏_2026_20260815.xlsx",
+        "file_name": "专业录取分数_江苏_2026_20261227.xlsx",
         "data_type": "major-score",
         "province_codes": [
           "jiangsu"
@@ -8495,17 +8776,17 @@
         "years": [
           "2026"
         ],
-        "row_count": 2023,
+        "row_count": 7030,
         "column_count": 20,
-        "file_size": 231954,
-        "sha256": "b515b9ee7dda10ef1cfdbc0d07411e6c5ab6f40fb0f38b284507341d85be0239",
-        "cloud_path": "data_store/江苏/专业录取分数_江苏_2026_20260815.xlsx"
+        "file_size": 746840,
+        "sha256": "a95cdb2226d14b7c36a0e964489b45e9012b1841b618dec48537343603978111",
+        "cloud_path": "data_store/江苏/专业录取分数_江苏_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "专业录取分数_江苏_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 19981,
-        "sha256": "94197f31aa304ad6610934634255b63018f14d1cc473205038d1bff8d0b5353e",
+        "file_size": 18526,
+        "sha256": "4811b89c77521032251f69247c165541a60dc478c9362d12c246e10ae61ef288",
         "cloud_path": "samples/江苏/专业录取分数_江苏_2026_样例.xlsx"
       }
     },
@@ -8595,7 +8876,7 @@
     {
       "sample_id": "报考师专家版联表_江苏_2026_样例",
       "source": {
-        "file_name": "报考师专家版联表_江苏_2026_20260816.xlsx",
+        "file_name": "报考师专家版联表_江苏_2026_20261227.xlsx",
         "data_type": "expert-linked",
         "province_codes": [
           "jiangsu"
@@ -8608,15 +8889,15 @@
         ],
         "row_count": 29807,
         "column_count": 46,
-        "file_size": 5418505,
-        "sha256": "81c556097592ab93702f7d9be0ebc36e609026043991dc95966ded7c2f11d6d5",
-        "cloud_path": "data_store/江苏/报考师专家版联表_江苏_2026_20260816.xlsx"
+        "file_size": 5450115,
+        "sha256": "22dd3b90fa69a7de9b4d5be82e57428fdcaec8b1105e0a1db370914050618d77",
+        "cloud_path": "data_store/江苏/报考师专家版联表_江苏_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "报考师专家版联表_江苏_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 33790,
-        "sha256": "e414824f45b369a3cf19ed904e663a1c544c311d7db57087b0667f4fafe31c8f",
+        "file_size": 30623,
+        "sha256": "f685f5a0c03f1e48353a69eb62db18bfeb1e0185cacab18881070b86606977bc",
         "cloud_path": "samples/江苏/报考师专家版联表_江苏_2026_样例.xlsx"
       }
     },
@@ -8959,7 +9240,7 @@
     {
       "sample_id": "院校录取分数_江苏_2026_样例",
       "source": {
-        "file_name": "院校录取分数_江苏_2026_20260815.xlsx",
+        "file_name": "院校录取分数_江苏_2026_20261227.xlsx",
         "data_type": "college-score",
         "province_codes": [
           "jiangsu"
@@ -8970,17 +9251,17 @@
         "years": [
           "2026"
         ],
-        "row_count": 5103,
+        "row_count": 6447,
         "column_count": 17,
-        "file_size": 370299,
-        "sha256": "8044ff2e6a43691013419803d15b594817a42f0d2c3ad89bda2eebebc962d23c",
-        "cloud_path": "data_store/江苏/院校录取分数_江苏_2026_20260815.xlsx"
+        "file_size": 471280,
+        "sha256": "d59c0d7c270d06b3352b76a95257d00a1678967593a1f61fa9d872449f1dc7af",
+        "cloud_path": "data_store/江苏/院校录取分数_江苏_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "院校录取分数_江苏_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 13754,
-        "sha256": "8baf8cbe954f5d1e742600821ae0539bf67b7adabe78279a90e0b13c4f8e8702",
+        "file_size": 13801,
+        "sha256": "8854a06882e106e65411b80de215cccc2ab572f4839cfde04d3a96f7d8e8f457",
         "cloud_path": "samples/江苏/院校录取分数_江苏_2026_样例.xlsx"
       }
     },
@@ -9097,6 +9378,34 @@
       }
     },
     {
+      "sample_id": "专业录取分数_江西_2026_样例",
+      "source": {
+        "file_name": "专业录取分数_江西_2026_20261227.xlsx",
+        "data_type": "major-score",
+        "province_codes": [
+          "jiangxi"
+        ],
+        "province_names": [
+          "江西"
+        ],
+        "years": [
+          "2026"
+        ],
+        "row_count": 7288,
+        "column_count": 20,
+        "file_size": 743002,
+        "sha256": "5c6944b393760028ae9338961e7da265bf451b98650052e7ab626da09e82960d",
+        "cloud_path": "data_store/江西/专业录取分数_江西_2026_20261227.xlsx"
+      },
+      "sample": {
+        "file_name": "专业录取分数_江西_2026_样例.xlsx",
+        "row_count": 100,
+        "file_size": 17584,
+        "sha256": "bbf365d41b8c5ee0f59af1a7ab11f1c5c5a90c2a5f52db99809f26face2c2be1",
+        "cloud_path": "samples/江西/专业录取分数_江西_2026_样例.xlsx"
+      }
+    },
+    {
       "sample_id": "历年一分一段_江西_历年_样例",
       "source": {
         "file_name": "历年一分一段_江西_历年_20260815.xlsx",
@@ -9182,7 +9491,7 @@
     {
       "sample_id": "报考师专家版联表_江西_2026_样例",
       "source": {
-        "file_name": "报考师专家版联表_江西_2026_20260816.xlsx",
+        "file_name": "报考师专家版联表_江西_2026_20261227.xlsx",
         "data_type": "expert-linked",
         "province_codes": [
           "jiangxi"
@@ -9195,15 +9504,15 @@
         ],
         "row_count": 42143,
         "column_count": 46,
-        "file_size": 7675408,
-        "sha256": "4ad0369344a40381f6f7d10f0cf3b27058b6c557b41f362bcc29c7bb80fc78af",
-        "cloud_path": "data_store/江西/报考师专家版联表_江西_2026_20260816.xlsx"
+        "file_size": 7635196,
+        "sha256": "b495973a7c92895e0a1fb8a5a2a2138e62247ff98f7cc9337fd686e96cdc6a9d",
+        "cloud_path": "data_store/江西/报考师专家版联表_江西_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "报考师专家版联表_江西_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 30709,
-        "sha256": "3240b4f66071dab880fe76c569e8c413342d4746787e371ebe3dea814abd7a46",
+        "file_size": 30088,
+        "sha256": "0543a118451d29be0847a84f7fb112f8b2d7c5b5fa416ded21bba7d0a976e421",
         "cloud_path": "samples/江西/报考师专家版联表_江西_2026_样例.xlsx"
       }
     },
@@ -9544,6 +9853,34 @@
       }
     },
     {
+      "sample_id": "院校录取分数_江西_2026_样例",
+      "source": {
+        "file_name": "院校录取分数_江西_2026_20261227.xlsx",
+        "data_type": "college-score",
+        "province_codes": [
+          "jiangxi"
+        ],
+        "province_names": [
+          "江西"
+        ],
+        "years": [
+          "2026"
+        ],
+        "row_count": 1819,
+        "column_count": 17,
+        "file_size": 147543,
+        "sha256": "6136258f158d4696555f4929b762a3cdc80dd03e10e95efc096ad56db1cb4481",
+        "cloud_path": "data_store/江西/院校录取分数_江西_2026_20261227.xlsx"
+      },
+      "sample": {
+        "file_name": "院校录取分数_江西_2026_样例.xlsx",
+        "row_count": 100,
+        "file_size": 14300,
+        "sha256": "9b81cbfe48d6b8cc9ff0704bbe95bc19d3f22999af173806b411164c94831cae",
+        "cloud_path": "samples/江西/院校录取分数_江西_2026_样例.xlsx"
+      }
+    },
+    {
       "sample_id": "专业录取分数_河北_2022_样例",
       "source": {
         "file_name": "专业录取分数_河北_2022_20260816.xlsx",
@@ -9658,7 +9995,7 @@
     {
       "sample_id": "专业录取分数_河北_2026_样例",
       "source": {
-        "file_name": "专业录取分数_河北_2026_20260816.xlsx",
+        "file_name": "专业录取分数_河北_2026_20261227.xlsx",
         "data_type": "major-score",
         "province_codes": [
           "hebei"
@@ -9669,17 +10006,17 @@
         "years": [
           "2026"
         ],
-        "row_count": 29674,
+        "row_count": 50425,
         "column_count": 19,
-        "file_size": 2710189,
-        "sha256": "1e6d708cdfb1415f5c4dd234397a3e2b7b5fbc9c16d119f61f152a9316a042bb",
-        "cloud_path": "data_store/河北/专业录取分数_河北_2026_20260816.xlsx"
+        "file_size": 4522219,
+        "sha256": "f334884ac07f70d4b68676adfa3825e3bc9d69b97ba5e421dbad570624e74683",
+        "cloud_path": "data_store/河北/专业录取分数_河北_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "专业录取分数_河北_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 17221,
-        "sha256": "bd964ab325dc5310bdd8207eeb97c2a8be39dc3f84beecc6b0b399633aee7681",
+        "file_size": 17222,
+        "sha256": "c88e4b4f361d79efbc1ad66244aa2abfa614440b7bc69d9b04a4e2ac35db010e",
         "cloud_path": "samples/河北/专业录取分数_河北_2026_样例.xlsx"
       }
     },
@@ -9770,7 +10107,7 @@
     {
       "sample_id": "报考师专家版联表_河北_2026_样例",
       "source": {
-        "file_name": "报考师专家版联表_河北_2026_20260816.xlsx",
+        "file_name": "报考师专家版联表_河北_2026_20261227.xlsx",
         "data_type": "expert-linked",
         "province_codes": [
           "hebei"
@@ -9783,15 +10120,15 @@
         ],
         "row_count": 55024,
         "column_count": 45,
-        "file_size": 9766317,
-        "sha256": "c3ec29539cf0cd336e26bffea998e09ce81d1343d583e2ccc26003a200e7cacd",
-        "cloud_path": "data_store/河北/报考师专家版联表_河北_2026_20260816.xlsx"
+        "file_size": 10086110,
+        "sha256": "45103f9216d07ddfbbbd4f020aca77fbfff12d64bb4cbedfdfe876909defb7d2",
+        "cloud_path": "data_store/河北/报考师专家版联表_河北_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "报考师专家版联表_河北_2026_样例.xlsx",
         "row_count": 100,
         "file_size": 29296,
-        "sha256": "713a5804d6a43c75b6942525a77918aa88e21bb9218d589a6d41e33590b59c6e",
+        "sha256": "53a47ab7272239d83ff4e20fc7ae2337a344df23f0be17049ea717ee6701a066",
         "cloud_path": "samples/河北/报考师专家版联表_河北_2026_样例.xlsx"
       }
     },
@@ -10134,7 +10471,7 @@
     {
       "sample_id": "院校录取分数_河北_2026_样例",
       "source": {
-        "file_name": "院校录取分数_河北_2026_20260816.xlsx",
+        "file_name": "院校录取分数_河北_2026_20261227.xlsx",
         "data_type": "college-score",
         "province_codes": [
           "hebei"
@@ -10145,17 +10482,17 @@
         "years": [
           "2026"
         ],
-        "row_count": 2754,
+        "row_count": 5253,
         "column_count": 16,
-        "file_size": 200613,
-        "sha256": "08d0bd5a1642d95fd26937d5ad0fa59aafd77edd11a596514d199582d0581476",
-        "cloud_path": "data_store/河北/院校录取分数_河北_2026_20260816.xlsx"
+        "file_size": 380294,
+        "sha256": "0fedb51d183d6d9bdfff5651cb6936fe0f7cb07f0a5a4ee94a668d0d54c7a954",
+        "cloud_path": "data_store/河北/院校录取分数_河北_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "院校录取分数_河北_2026_样例.xlsx",
         "row_count": 100,
         "file_size": 13620,
-        "sha256": "1113a7cfb638a5f72de0414d8887846762151389991cc6c664a33fe34dcf2cdc",
+        "sha256": "e2f475e6a06381a56245806a6b999b9bfa51864d8df9c8079757022503019a48",
         "cloud_path": "samples/河北/院校录取分数_河北_2026_样例.xlsx"
       }
     },
@@ -10272,6 +10609,34 @@
       }
     },
     {
+      "sample_id": "专业录取分数_河南_2026_样例",
+      "source": {
+        "file_name": "专业录取分数_河南_2026_20261227.xlsx",
+        "data_type": "major-score",
+        "province_codes": [
+          "henan"
+        ],
+        "province_names": [
+          "河南"
+        ],
+        "years": [
+          "2026"
+        ],
+        "row_count": 13342,
+        "column_count": 20,
+        "file_size": 1401202,
+        "sha256": "e3aad2245a31ceaa99a57d19996b29674b0e31989862e477c5d06c806e80b096",
+        "cloud_path": "data_store/河南/专业录取分数_河南_2026_20261227.xlsx"
+      },
+      "sample": {
+        "file_name": "专业录取分数_河南_2026_样例.xlsx",
+        "row_count": 100,
+        "file_size": 17955,
+        "sha256": "e91460413af3f6d6afcc175b47df15a2e46494f7f397eb119f61aa75bb51e8d8",
+        "cloud_path": "samples/河南/专业录取分数_河南_2026_样例.xlsx"
+      }
+    },
+    {
       "sample_id": "历年一分一段_河南_历年_样例",
       "source": {
         "file_name": "历年一分一段_河南_历年_20260815.xlsx",
@@ -10359,7 +10724,7 @@
     {
       "sample_id": "报考师专家版联表_河南_2026_样例",
       "source": {
-        "file_name": "报考师专家版联表_河南_2026_20260816.xlsx",
+        "file_name": "报考师专家版联表_河南_2026_20261227.xlsx",
         "data_type": "expert-linked",
         "province_codes": [
           "henan"
@@ -10372,15 +10737,15 @@
         ],
         "row_count": 63586,
         "column_count": 46,
-        "file_size": 11443976,
-        "sha256": "8c7693cd4babb893dd051ca0cc68c9882e15d7d637f627764bcabb6935ba741b",
-        "cloud_path": "data_store/河南/报考师专家版联表_河南_2026_20260816.xlsx"
+        "file_size": 11420654,
+        "sha256": "bd3734139be2d8176a285cce3315a2739a05e17dc46717ccc03355ef228ac92b",
+        "cloud_path": "data_store/河南/报考师专家版联表_河南_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "报考师专家版联表_河南_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 29504,
-        "sha256": "2616a931e357f43a14099aca0d24bf1b675596dc78c26edaf1aff419ffc089c7",
+        "file_size": 29657,
+        "sha256": "03c8f384f86b4dabc5193064b1ca5f6fabe67b826264537c7c8de4f9df46d4f1",
         "cloud_path": "samples/河南/报考师专家版联表_河南_2026_样例.xlsx"
       }
     },
@@ -10718,6 +11083,34 @@
         "file_size": 14535,
         "sha256": "346bd422f2e982bb2d28115d459b94488425fd23eeab6eb80d5643ffe2994654",
         "cloud_path": "samples/河南/院校录取分数_河南_2025_样例.xlsx"
+      }
+    },
+    {
+      "sample_id": "院校录取分数_河南_2026_样例",
+      "source": {
+        "file_name": "院校录取分数_河南_2026_20261227.xlsx",
+        "data_type": "college-score",
+        "province_codes": [
+          "henan"
+        ],
+        "province_names": [
+          "河南"
+        ],
+        "years": [
+          "2026"
+        ],
+        "row_count": 8426,
+        "column_count": 17,
+        "file_size": 636528,
+        "sha256": "7a1486c7c2ff92674d9482efeb833e01a2fb370dfc9a15982d7e371fbe35d4dd",
+        "cloud_path": "data_store/河南/院校录取分数_河南_2026_20261227.xlsx"
+      },
+      "sample": {
+        "file_name": "院校录取分数_河南_2026_样例.xlsx",
+        "row_count": 100,
+        "file_size": 14322,
+        "sha256": "ec05123407a3db7195be7500ccb38ca4b67143c7228d48e99d39898a572b78dc",
+        "cloud_path": "samples/河南/院校录取分数_河南_2026_样例.xlsx"
       }
     },
     {
@@ -11449,7 +11842,7 @@
     {
       "sample_id": "专业录取分数_海南_2026_样例",
       "source": {
-        "file_name": "专业录取分数_海南_2026_20260815.xlsx",
+        "file_name": "专业录取分数_海南_2026_20261227.xlsx",
         "data_type": "major-score",
         "province_codes": [
           "hainan"
@@ -11460,17 +11853,17 @@
         "years": [
           "2026"
         ],
-        "row_count": 1333,
+        "row_count": 4014,
         "column_count": 20,
-        "file_size": 158625,
-        "sha256": "ec8960d493a80b7f932995170080ed4cb0e50c3319947b5e0a5edc3932c1fd05",
-        "cloud_path": "data_store/海南/专业录取分数_海南_2026_20260815.xlsx"
+        "file_size": 436438,
+        "sha256": "f2ca7c9ade4475b9ea2a0b36121b17250ab477e4fcc41c9791ad69184c1154d9",
+        "cloud_path": "data_store/海南/专业录取分数_海南_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "专业录取分数_海南_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 21259,
-        "sha256": "7205fbfc860f7d8eb34894250655cc039a80d0a8e677c701b4723c2dd5dac627",
+        "file_size": 18058,
+        "sha256": "0bf63f1b9db6442f812cf56d88cdcec4e2499555f2f2d559bea8488bb862eff9",
         "cloud_path": "samples/海南/专业录取分数_海南_2026_样例.xlsx"
       }
     },
@@ -11558,7 +11951,7 @@
     {
       "sample_id": "报考师专家版联表_海南_2026_样例",
       "source": {
-        "file_name": "报考师专家版联表_海南_2026_20260816.xlsx",
+        "file_name": "报考师专家版联表_海南_2026_20261227.xlsx",
         "data_type": "expert-linked",
         "province_codes": [
           "hainan"
@@ -11571,15 +11964,15 @@
         ],
         "row_count": 15471,
         "column_count": 46,
-        "file_size": 2804812,
-        "sha256": "63f5d543420457a7917d0df9eac027ee8afbe86dcc6dccce4caa07620c32caef",
-        "cloud_path": "data_store/海南/报考师专家版联表_海南_2026_20260816.xlsx"
+        "file_size": 2829913,
+        "sha256": "c9994ee563b02816c7fc0098c8e0a464897272be7b90cfb8117757e285aff591",
+        "cloud_path": "data_store/海南/报考师专家版联表_海南_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "报考师专家版联表_海南_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 34432,
-        "sha256": "88b720779f9a78d75843bac56eb512171e32b10485b9ef79529ae9d29b358d85",
+        "file_size": 31451,
+        "sha256": "993fb54ecc279a869784757902c338bb230c6d378d64c2b08d6b6e09e34a810f",
         "cloud_path": "samples/海南/报考师专家版联表_海南_2026_样例.xlsx"
       }
     },
@@ -11670,7 +12063,7 @@
     {
       "sample_id": "院校录取分数_海南_2017_样例",
       "source": {
-        "file_name": "院校录取分数_海南_2017_20260815.xlsx",
+        "file_name": "院校录取分数_海南_2017_20261227.xlsx",
         "data_type": "college-score",
         "province_codes": [
           "hainan"
@@ -11681,24 +12074,24 @@
         "years": [
           "2017"
         ],
-        "row_count": 2106,
+        "row_count": 2110,
         "column_count": 17,
-        "file_size": 182288,
-        "sha256": "21737cf8e8047b858b394e853f8720cc7753fd4cbc749181865e81201d3ac741",
-        "cloud_path": "data_store/海南/院校录取分数_海南_2017_20260815.xlsx"
+        "file_size": 182605,
+        "sha256": "b675867ccd4e4fc455c65cbd834b980375581b523fcfbcb94d876d5cf0586f1a",
+        "cloud_path": "data_store/海南/院校录取分数_海南_2017_20261227.xlsx"
       },
       "sample": {
         "file_name": "院校录取分数_海南_2017_样例.xlsx",
         "row_count": 100,
-        "file_size": 14673,
-        "sha256": "2107b688112a727ac05c7d776cc9c3e1f44c6563185592f0cddfd9b055dcbef0",
+        "file_size": 14674,
+        "sha256": "022221843e544ac41b18ef8274f22844c8b354c41cbdd63f02dd44c49ab67655",
         "cloud_path": "samples/海南/院校录取分数_海南_2017_样例.xlsx"
       }
     },
     {
       "sample_id": "院校录取分数_海南_2018_样例",
       "source": {
-        "file_name": "院校录取分数_海南_2018_20260815.xlsx",
+        "file_name": "院校录取分数_海南_2018_20261227.xlsx",
         "data_type": "college-score",
         "province_codes": [
           "hainan"
@@ -11709,17 +12102,17 @@
         "years": [
           "2018"
         ],
-        "row_count": 2204,
+        "row_count": 2206,
         "column_count": 17,
-        "file_size": 190196,
-        "sha256": "7aac999b28c2114d33816c60ec3c579f702001f394cf03fc08d122dfbdfadda9",
-        "cloud_path": "data_store/海南/院校录取分数_海南_2018_20260815.xlsx"
+        "file_size": 190360,
+        "sha256": "8b380956bca598c0f62dadf92b29a5b9406db6ed8e5a70e69818a8b510ddf48e",
+        "cloud_path": "data_store/海南/院校录取分数_海南_2018_20261227.xlsx"
       },
       "sample": {
         "file_name": "院校录取分数_海南_2018_样例.xlsx",
         "row_count": 100,
-        "file_size": 14681,
-        "sha256": "c517f15b6865b7301fd2d310efee54cf20dd42c812ee6394d7aad4a6572ad0fa",
+        "file_size": 14682,
+        "sha256": "ee5ad25ce3b43cb41e6c3784e900a13a68ca5cac47e2e44432923ef52b8b6cf0",
         "cloud_path": "samples/海南/院校录取分数_海南_2018_样例.xlsx"
       }
     },
@@ -11922,7 +12315,7 @@
     {
       "sample_id": "院校录取分数_海南_2026_样例",
       "source": {
-        "file_name": "院校录取分数_海南_2026_20260815.xlsx",
+        "file_name": "院校录取分数_海南_2026_20261227.xlsx",
         "data_type": "college-score",
         "province_codes": [
           "hainan"
@@ -11933,17 +12326,17 @@
         "years": [
           "2026"
         ],
-        "row_count": 2958,
+        "row_count": 3555,
         "column_count": 17,
-        "file_size": 217698,
-        "sha256": "89cf350ad9c541b301930c04ff2b839f21b648094a601e26883f670cceae23eb",
-        "cloud_path": "data_store/海南/院校录取分数_海南_2026_20260815.xlsx"
+        "file_size": 264769,
+        "sha256": "b3ec6e0126fdd8e88486445078a246ffa7131656f58e08b89baf887e8b094b85",
+        "cloud_path": "data_store/海南/院校录取分数_海南_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "院校录取分数_海南_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 13647,
-        "sha256": "6ec683a55297e77f766f1bba7b56cde9069a03559f8279b1135a47bfad51a0a8",
+        "file_size": 13649,
+        "sha256": "486cd4a70bcc1c7bd9bf87c4f0396b7b9eb0990a3000be194f5c220af7111bcf",
         "cloud_path": "samples/海南/院校录取分数_海南_2026_样例.xlsx"
       }
     },
@@ -12062,7 +12455,7 @@
     {
       "sample_id": "专业录取分数_湖北_2026_样例",
       "source": {
-        "file_name": "专业录取分数_湖北_2026_20260815.xlsx",
+        "file_name": "专业录取分数_湖北_2026_20261227.xlsx",
         "data_type": "major-score",
         "province_codes": [
           "hubei"
@@ -12073,17 +12466,17 @@
         "years": [
           "2026"
         ],
-        "row_count": 2138,
+        "row_count": 7471,
         "column_count": 20,
-        "file_size": 253028,
-        "sha256": "0cc752b2f1893a9c5ae0d715251a7747bcb4748685bf65ea9de135f8b3fe0e4a",
-        "cloud_path": "data_store/湖北/专业录取分数_湖北_2026_20260815.xlsx"
+        "file_size": 803621,
+        "sha256": "49466d50c5eb2724f5110f4a941e610f232526c64001e447bd31a529d7360c54",
+        "cloud_path": "data_store/湖北/专业录取分数_湖北_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "专业录取分数_湖北_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 19738,
-        "sha256": "ebe55d355489241619517be9b660a52a5810697b8af09ee94558a3d377318c3d",
+        "file_size": 18216,
+        "sha256": "359ee44a7bc566dfb7a3f1bda15b52d9a427b9089098c12b484f9dde478af4ed",
         "cloud_path": "samples/湖北/专业录取分数_湖北_2026_样例.xlsx"
       }
     },
@@ -12174,7 +12567,7 @@
     {
       "sample_id": "报考师专家版联表_湖北_2026_样例",
       "source": {
-        "file_name": "报考师专家版联表_湖北_2026_20260816.xlsx",
+        "file_name": "报考师专家版联表_湖北_2026_20261227.xlsx",
         "data_type": "expert-linked",
         "province_codes": [
           "hubei"
@@ -12187,15 +12580,15 @@
         ],
         "row_count": 32971,
         "column_count": 46,
-        "file_size": 5914417,
-        "sha256": "8fd9bc72606f43d97ca3bcf550bfd513e1b62149143d5f0de0554dec0376ca99",
-        "cloud_path": "data_store/湖北/报考师专家版联表_湖北_2026_20260816.xlsx"
+        "file_size": 5952508,
+        "sha256": "2514a870bc97185ebbb8f4361a1a1fc7c8a40d961fec1f3b526050c0229fbcab",
+        "cloud_path": "data_store/湖北/报考师专家版联表_湖北_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "报考师专家版联表_湖北_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 34350,
-        "sha256": "d06097f73988d82a7ee34da12d28010cd3522676a2d7e7865bfbdc6bb609bb68",
+        "file_size": 31006,
+        "sha256": "d76f99be8d2005675edc2e9aa401600a4d60336aec3c508ce060e6fe93cb7e91",
         "cloud_path": "samples/湖北/报考师专家版联表_湖北_2026_样例.xlsx"
       }
     },
@@ -12538,7 +12931,7 @@
     {
       "sample_id": "院校录取分数_湖北_2026_样例",
       "source": {
-        "file_name": "院校录取分数_湖北_2026_20260815.xlsx",
+        "file_name": "院校录取分数_湖北_2026_20261227.xlsx",
         "data_type": "college-score",
         "province_codes": [
           "hubei"
@@ -12549,17 +12942,17 @@
         "years": [
           "2026"
         ],
-        "row_count": 5358,
+        "row_count": 7511,
         "column_count": 17,
-        "file_size": 389453,
-        "sha256": "789069357bc6036213c013eb25c0c8ba32c9c31ad2aaca073c25a9c0a4aadac0",
-        "cloud_path": "data_store/湖北/院校录取分数_湖北_2026_20260815.xlsx"
+        "file_size": 552405,
+        "sha256": "0ae442e26b91aeacc472a20fa55cd9b9aab63ab2df2b08297fc6498c40e900b2",
+        "cloud_path": "data_store/湖北/院校录取分数_湖北_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "院校录取分数_湖北_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 13494,
-        "sha256": "e2898526d4bb224757fe44f4a68193d7145b0641950b40bd94a4b2be695fa94a",
+        "file_size": 13590,
+        "sha256": "88585c298ca47178353e47be75d7a4bd4f3c68e34d39ab38b7fef8c3d1e3d823",
         "cloud_path": "samples/湖北/院校录取分数_湖北_2026_样例.xlsx"
       }
     },
@@ -12678,7 +13071,7 @@
     {
       "sample_id": "专业录取分数_湖南_2026_样例",
       "source": {
-        "file_name": "专业录取分数_湖南_2026_20260815.xlsx",
+        "file_name": "专业录取分数_湖南_2026_20261227.xlsx",
         "data_type": "major-score",
         "province_codes": [
           "hunan"
@@ -12689,17 +13082,17 @@
         "years": [
           "2026"
         ],
-        "row_count": 3119,
+        "row_count": 10065,
         "column_count": 20,
-        "file_size": 353213,
-        "sha256": "ec5dc79a82be2a2e155bbf5a99483650a979451ca4466a2a4254648095444cfb",
-        "cloud_path": "data_store/湖南/专业录取分数_湖南_2026_20260815.xlsx"
+        "file_size": 1064137,
+        "sha256": "062915f65e4fcaf6301b1b969d719f47474d6475ecceb9091d8f585f627d2402",
+        "cloud_path": "data_store/湖南/专业录取分数_湖南_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "专业录取分数_湖南_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 22309,
-        "sha256": "22dffc1d3d3f681d86a9a932ea2e10f1d4553f9e2ce33d2044c6f8f0a86a4d9e",
+        "file_size": 19248,
+        "sha256": "6a4f14394e87964b143cf135649815c57b0210682b54fe67d9a3546f5f700058",
         "cloud_path": "samples/湖南/专业录取分数_湖南_2026_样例.xlsx"
       }
     },
@@ -12790,7 +13183,7 @@
     {
       "sample_id": "报考师专家版联表_湖南_2026_样例",
       "source": {
-        "file_name": "报考师专家版联表_湖南_2026_20260816.xlsx",
+        "file_name": "报考师专家版联表_湖南_2026_20261227.xlsx",
         "data_type": "expert-linked",
         "province_codes": [
           "hunan"
@@ -12803,15 +13196,15 @@
         ],
         "row_count": 40923,
         "column_count": 46,
-        "file_size": 7357563,
-        "sha256": "4bb368adbae13a99cd95d36a6f5af35fdaa1bc37763c5c2151d29033fdcababe",
-        "cloud_path": "data_store/湖南/报考师专家版联表_湖南_2026_20260816.xlsx"
+        "file_size": 7394214,
+        "sha256": "c0532877fe298ccf0433182a1cc9f1ad0007aa887023c1ee2d56f89d0e9e51b3",
+        "cloud_path": "data_store/湖南/报考师专家版联表_湖南_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "报考师专家版联表_湖南_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 35344,
-        "sha256": "521b94af75088d2e353204b489636551f8fa6df3d01840b40d6477c457467a19",
+        "file_size": 30998,
+        "sha256": "7fbdab4ebd41a4f1a956b991cf307eb3a98894aee93e7883c297f7b4e79d09ad",
         "cloud_path": "samples/湖南/报考师专家版联表_湖南_2026_样例.xlsx"
       }
     },
@@ -13154,7 +13547,7 @@
     {
       "sample_id": "院校录取分数_湖南_2026_样例",
       "source": {
-        "file_name": "院校录取分数_湖南_2026_20260815.xlsx",
+        "file_name": "院校录取分数_湖南_2026_20261227.xlsx",
         "data_type": "college-score",
         "province_codes": [
           "hunan"
@@ -13165,17 +13558,17 @@
         "years": [
           "2026"
         ],
-        "row_count": 6784,
+        "row_count": 8354,
         "column_count": 17,
-        "file_size": 494599,
-        "sha256": "b5920586860d7d637767f7c27da9330be90bf094a0c182fa23c12d3ed9b8b236",
-        "cloud_path": "data_store/湖南/院校录取分数_湖南_2026_20260815.xlsx"
+        "file_size": 614119,
+        "sha256": "bac6be555b8fb88c3acd18ca8bf420443867d4251911c8d52168bffd0fcd82b5",
+        "cloud_path": "data_store/湖南/院校录取分数_湖南_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "院校录取分数_湖南_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 13498,
-        "sha256": "caf5c3e7cf317e107d21a844c106b807e0a42101ed4108d450467737b927e74b",
+        "file_size": 13700,
+        "sha256": "8f32960b81ecd3bf2d5b37f2c3df0362ded8fceaca8917a1ba88facdb4a9633c",
         "cloud_path": "samples/湖南/院校录取分数_湖南_2026_样例.xlsx"
       }
     },
@@ -13292,6 +13685,34 @@
       }
     },
     {
+      "sample_id": "专业录取分数_甘肃_2026_样例",
+      "source": {
+        "file_name": "专业录取分数_甘肃_2026_20261227.xlsx",
+        "data_type": "major-score",
+        "province_codes": [
+          "gansu"
+        ],
+        "province_names": [
+          "甘肃"
+        ],
+        "years": [
+          "2026"
+        ],
+        "row_count": 7586,
+        "column_count": 20,
+        "file_size": 798762,
+        "sha256": "1a67584a378a720dd0686d432c02272a46cffa7a32fff5f0015c1530f3d6c0e5",
+        "cloud_path": "data_store/甘肃/专业录取分数_甘肃_2026_20261227.xlsx"
+      },
+      "sample": {
+        "file_name": "专业录取分数_甘肃_2026_样例.xlsx",
+        "row_count": 100,
+        "file_size": 18024,
+        "sha256": "28f34337b74dc3262cdd73325f61370ae1370a64283bbe69d68d7a7f787285dc",
+        "cloud_path": "samples/甘肃/专业录取分数_甘肃_2026_样例.xlsx"
+      }
+    },
+    {
       "sample_id": "历年一分一段_甘肃_历年_样例",
       "source": {
         "file_name": "历年一分一段_甘肃_历年_20260815.xlsx",
@@ -13375,7 +13796,7 @@
     {
       "sample_id": "报考师专家版联表_甘肃_2026_样例",
       "source": {
-        "file_name": "报考师专家版联表_甘肃_2026_20260816.xlsx",
+        "file_name": "报考师专家版联表_甘肃_2026_20261227.xlsx",
         "data_type": "expert-linked",
         "province_codes": [
           "gansu"
@@ -13388,15 +13809,15 @@
         ],
         "row_count": 33672,
         "column_count": 46,
-        "file_size": 6140333,
-        "sha256": "96bc9df07a6c26fe8535a72e34e9054ae02f8716ca10c01c10406221ba8a02ec",
-        "cloud_path": "data_store/甘肃/报考师专家版联表_甘肃_2026_20260816.xlsx"
+        "file_size": 6160509,
+        "sha256": "b2f90e6a3180da5b42a97739f137967a92dffe03480c8e832f0d21adb2345618",
+        "cloud_path": "data_store/甘肃/报考师专家版联表_甘肃_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "报考师专家版联表_甘肃_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 30861,
-        "sha256": "96bbbc4b06c01cabf207bd1da5d476f25b3b05e9e5abe71dfd502ecd807b9d2f",
+        "file_size": 30354,
+        "sha256": "088d12d11d48e502021ec50fe88ea87f52032371be660400a187d20af8c8a142",
         "cloud_path": "samples/甘肃/报考师专家版联表_甘肃_2026_样例.xlsx"
       }
     },
@@ -13737,6 +14158,34 @@
       }
     },
     {
+      "sample_id": "院校录取分数_甘肃_2026_样例",
+      "source": {
+        "file_name": "院校录取分数_甘肃_2026_20261227.xlsx",
+        "data_type": "college-score",
+        "province_codes": [
+          "gansu"
+        ],
+        "province_names": [
+          "甘肃"
+        ],
+        "years": [
+          "2026"
+        ],
+        "row_count": 7700,
+        "column_count": 17,
+        "file_size": 571090,
+        "sha256": "dad750882b599954f1e7e0429141555ffce8f433e36b704216f62029a13c2292",
+        "cloud_path": "data_store/甘肃/院校录取分数_甘肃_2026_20261227.xlsx"
+      },
+      "sample": {
+        "file_name": "院校录取分数_甘肃_2026_样例.xlsx",
+        "row_count": 100,
+        "file_size": 13616,
+        "sha256": "aa7f0fb7c0bb2951537ae6946fb71ab0d2c1ff09da1c019b417463e2bd8a90cb",
+        "cloud_path": "samples/甘肃/院校录取分数_甘肃_2026_样例.xlsx"
+      }
+    },
+    {
       "sample_id": "专业录取分数_福建_2022_样例",
       "source": {
         "file_name": "专业录取分数_福建_2022_20260815.xlsx",
@@ -13851,7 +14300,7 @@
     {
       "sample_id": "专业录取分数_福建_2026_样例",
       "source": {
-        "file_name": "专业录取分数_福建_2026_20260815.xlsx",
+        "file_name": "专业录取分数_福建_2026_20261227.xlsx",
         "data_type": "major-score",
         "province_codes": [
           "fujian"
@@ -13862,17 +14311,17 @@
         "years": [
           "2026"
         ],
-        "row_count": 1616,
+        "row_count": 12020,
         "column_count": 20,
-        "file_size": 201531,
-        "sha256": "3c794ef8f90e05268e30d0ab7bc5bd8ddfaa41e98da68b93077162bde182e7f9",
-        "cloud_path": "data_store/福建/专业录取分数_福建_2026_20260815.xlsx"
+        "file_size": 1209616,
+        "sha256": "2b9d9c07d1b86635d36d9582471604d6d04e27453192cc8a69626999cd726459",
+        "cloud_path": "data_store/福建/专业录取分数_福建_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "专业录取分数_福建_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 22013,
-        "sha256": "ed5519d09d85cae21f644c3edda1ee2389de52f365f8e789d94dbba751551269",
+        "file_size": 17395,
+        "sha256": "782c9b5aff499d790ce7426debe427098af7e16988573fb64d8d894a5ad063e2",
         "cloud_path": "samples/福建/专业录取分数_福建_2026_样例.xlsx"
       }
     },
@@ -13962,7 +14411,7 @@
     {
       "sample_id": "报考师专家版联表_福建_2026_样例",
       "source": {
-        "file_name": "报考师专家版联表_福建_2026_20260816.xlsx",
+        "file_name": "报考师专家版联表_福建_2026_20261227.xlsx",
         "data_type": "expert-linked",
         "province_codes": [
           "fujian"
@@ -13975,15 +14424,15 @@
         ],
         "row_count": 27448,
         "column_count": 46,
-        "file_size": 4936658,
-        "sha256": "4a0f1f80d9388e16b66db7314c75ed7fc6155230ab3d91f632c49adcf007c03c",
-        "cloud_path": "data_store/福建/报考师专家版联表_福建_2026_20260816.xlsx"
+        "file_size": 5066373,
+        "sha256": "1f9f709f2d4f1b16abfb04d4d9674923b07dbc1bbc4d253a1cd9b64104ef2735",
+        "cloud_path": "data_store/福建/报考师专家版联表_福建_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "报考师专家版联表_福建_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 35027,
-        "sha256": "8b88377d3dc37b5bb458193c28aa2883d95ca873fe93cbb36d33815caf792a8e",
+        "file_size": 30541,
+        "sha256": "c9b7f57f2690fa94496827116f06b5d25f25cdcbc042b150c8d4749572fa0a0d",
         "cloud_path": "samples/福建/报考师专家版联表_福建_2026_样例.xlsx"
       }
     },
@@ -14326,7 +14775,7 @@
     {
       "sample_id": "院校录取分数_福建_2026_样例",
       "source": {
-        "file_name": "院校录取分数_福建_2026_20260815.xlsx",
+        "file_name": "院校录取分数_福建_2026_20261227.xlsx",
         "data_type": "college-score",
         "province_codes": [
           "fujian"
@@ -14337,17 +14786,17 @@
         "years": [
           "2026"
         ],
-        "row_count": 4544,
+        "row_count": 5635,
         "column_count": 17,
-        "file_size": 337658,
-        "sha256": "c0fa3f719d4aa71c26bcf765a44c871690eddbc7a1f129de8ec9f618d92d1d96",
-        "cloud_path": "data_store/福建/院校录取分数_福建_2026_20260815.xlsx"
+        "file_size": 419715,
+        "sha256": "1bf33a97edc2a95a38351b3bb3a11f1045d41467d41b4fe73a4e5b5b20391178",
+        "cloud_path": "data_store/福建/院校录取分数_福建_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "院校录取分数_福建_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 13596,
-        "sha256": "647a4dc8d5e0867a2ab994bccbdea102adf568acda5f9d58ceee6495ef16f641",
+        "file_size": 13663,
+        "sha256": "8b6e5e36ba728a4b3bd16a2c51f511ce5a0c219b782d4b679ff60742299b801d",
         "cloud_path": "samples/福建/院校录取分数_福建_2026_样例.xlsx"
       }
     },
@@ -14466,7 +14915,7 @@
     {
       "sample_id": "专业录取分数_贵州_2026_样例",
       "source": {
-        "file_name": "专业录取分数_贵州_2026_20260816.xlsx",
+        "file_name": "专业录取分数_贵州_2026_20261227.xlsx",
         "data_type": "major-score",
         "province_codes": [
           "guizhou"
@@ -14477,17 +14926,17 @@
         "years": [
           "2026"
         ],
-        "row_count": 25078,
+        "row_count": 36296,
         "column_count": 19,
-        "file_size": 2275424,
-        "sha256": "85db35fd04f65404a23b008ab5de960ceee1240592faae2b4d2dcbe720361af8",
-        "cloud_path": "data_store/贵州/专业录取分数_贵州_2026_20260816.xlsx"
+        "file_size": 3299860,
+        "sha256": "836b8bbb700793251a735e364c3afa6e9b7e65ffc182f32be2afb6ab5e90e4ba",
+        "cloud_path": "data_store/贵州/专业录取分数_贵州_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "专业录取分数_贵州_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 17075,
-        "sha256": "4007fae90b8678929e529ce78583ac653d4817192f3bc876d6ab76cf58bad433",
+        "file_size": 17983,
+        "sha256": "b58ef4205cdad6b7b7bfab47e032649c0be5b9f97900076bdb6cbf057578461f",
         "cloud_path": "samples/贵州/专业录取分数_贵州_2026_样例.xlsx"
       }
     },
@@ -14578,7 +15027,7 @@
     {
       "sample_id": "报考师专家版联表_贵州_2026_样例",
       "source": {
-        "file_name": "报考师专家版联表_贵州_2026_20260816.xlsx",
+        "file_name": "报考师专家版联表_贵州_2026_20261227.xlsx",
         "data_type": "expert-linked",
         "province_codes": [
           "guizhou"
@@ -14589,17 +15038,17 @@
         "years": [
           "2026"
         ],
-        "row_count": 39176,
+        "row_count": 39177,
         "column_count": 45,
-        "file_size": 7164898,
-        "sha256": "f03db49f9939f8e1d03c2da2283d8f90936e4b2bb9251c0f6d731c3afdc08e84",
-        "cloud_path": "data_store/贵州/报考师专家版联表_贵州_2026_20260816.xlsx"
+        "file_size": 7250260,
+        "sha256": "55e4abbf538688532ccb4a6126f1a172305583eaa66c7aeee7b0727bdfb63a1e",
+        "cloud_path": "data_store/贵州/报考师专家版联表_贵州_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "报考师专家版联表_贵州_2026_样例.xlsx",
         "row_count": 100,
         "file_size": 29692,
-        "sha256": "53219d8c48cd72001c76bc5bd516467a652f9628723ca159906630788e3191ff",
+        "sha256": "e08570e279319a1ba8747889569c2e17589019eff180c28135c879b64aa44f9a",
         "cloud_path": "samples/贵州/报考师专家版联表_贵州_2026_样例.xlsx"
       }
     },
@@ -14662,7 +15111,7 @@
     {
       "sample_id": "招生计划_贵州_2026_样例",
       "source": {
-        "file_name": "招生计划_贵州_2026_20260816.xlsx",
+        "file_name": "招生计划_贵州_2026_20261227.xlsx",
         "data_type": "enrollment-plan",
         "province_codes": [
           "guizhou"
@@ -14673,17 +15122,17 @@
         "years": [
           "2026"
         ],
-        "row_count": 39176,
+        "row_count": 39177,
         "column_count": 14,
-        "file_size": 2723470,
-        "sha256": "076d10ec8941c7ebb03945f860ea371af547021c6974768a8bcff83977e81eb4",
-        "cloud_path": "data_store/贵州/招生计划_贵州_2026_20260816.xlsx"
+        "file_size": 2724117,
+        "sha256": "e408503a6af3ff400977d3508264936cce62a6ba4757f4d43977b4ac30c2feee",
+        "cloud_path": "data_store/贵州/招生计划_贵州_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "招生计划_贵州_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 15040,
-        "sha256": "90887a4e76b50d609a700de3e81d407ef2568b496fa7a53a897fa269640cedc0",
+        "file_size": 15039,
+        "sha256": "0bcdf8f4c46c8231e9ab761fd7d6151d99390dc022cd312f150c27cd389861e5",
         "cloud_path": "samples/贵州/招生计划_贵州_2026_样例.xlsx"
       }
     },
@@ -14942,7 +15391,7 @@
     {
       "sample_id": "院校录取分数_贵州_2026_样例",
       "source": {
-        "file_name": "院校录取分数_贵州_2026_20260816.xlsx",
+        "file_name": "院校录取分数_贵州_2026_20261227.xlsx",
         "data_type": "college-score",
         "province_codes": [
           "guizhou"
@@ -14953,17 +15402,17 @@
         "years": [
           "2026"
         ],
-        "row_count": 2692,
+        "row_count": 4622,
         "column_count": 16,
-        "file_size": 195017,
-        "sha256": "a9c5b8300001665b16490eb4d8be1a3c87a18d09ae2821fdd8491045e9bd758e",
-        "cloud_path": "data_store/贵州/院校录取分数_贵州_2026_20260816.xlsx"
+        "file_size": 336371,
+        "sha256": "c74af68a48ba41499abc1ac16eb6baab7fe3c30b35749eba3637b9f4f73de533",
+        "cloud_path": "data_store/贵州/院校录取分数_贵州_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "院校录取分数_贵州_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 13197,
-        "sha256": "3ce50d57e6ff48ad15c0bf54b9e8a356f95ee4dddc191e84f66d99f6fa4f4d3e",
+        "file_size": 13435,
+        "sha256": "fb84ad4e6329b713453180b5d007b4c008c40d7c298c97dc9d9535f2482e61b8",
         "cloud_path": "samples/贵州/院校录取分数_贵州_2026_样例.xlsx"
       }
     },
@@ -15082,7 +15531,7 @@
     {
       "sample_id": "专业录取分数_辽宁_2026_样例",
       "source": {
-        "file_name": "专业录取分数_辽宁_2026_20260816.xlsx",
+        "file_name": "专业录取分数_辽宁_2026_20261227.xlsx",
         "data_type": "major-score",
         "province_codes": [
           "liaoning"
@@ -15093,17 +15542,17 @@
         "years": [
           "2026"
         ],
-        "row_count": 15368,
+        "row_count": 21438,
         "column_count": 19,
-        "file_size": 1428728,
-        "sha256": "f2b10c5ff6610f530e669820af1b86ee7c7fa4e6e54132a0ddd38f16d6d36afc",
-        "cloud_path": "data_store/辽宁/专业录取分数_辽宁_2026_20260816.xlsx"
+        "file_size": 1960783,
+        "sha256": "8ab81667bd2aeef665b33d1e0f510fc1e07a4b3f9c8641c941194d051c716ef2",
+        "cloud_path": "data_store/辽宁/专业录取分数_辽宁_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "专业录取分数_辽宁_2026_样例.xlsx",
         "row_count": 100,
         "file_size": 17755,
-        "sha256": "745b11cf275af375e20cdd8c19c97506cc2dd45ec069c5fea4ccb454c675e061",
+        "sha256": "76bb023b96ba3cb3af1ff3dbc9d9c99831d9173c122d1288bdd3a174ae15ea31",
         "cloud_path": "samples/辽宁/专业录取分数_辽宁_2026_样例.xlsx"
       }
     },
@@ -15193,7 +15642,7 @@
     {
       "sample_id": "报考师专家版联表_辽宁_2026_样例",
       "source": {
-        "file_name": "报考师专家版联表_辽宁_2026_20260816.xlsx",
+        "file_name": "报考师专家版联表_辽宁_2026_20261227.xlsx",
         "data_type": "expert-linked",
         "province_codes": [
           "liaoning"
@@ -15206,15 +15655,15 @@
         ],
         "row_count": 22544,
         "column_count": 45,
-        "file_size": 4183870,
-        "sha256": "2c8798e5ab022cbdf51472da35bcc0bb560571cb859fe3e3ced9fb74e37679aa",
-        "cloud_path": "data_store/辽宁/报考师专家版联表_辽宁_2026_20260816.xlsx"
+        "file_size": 4227273,
+        "sha256": "c8c7052358f9cbae333c0fbe6fe7549f6639bac76d407f955ff5bc572556a798",
+        "cloud_path": "data_store/辽宁/报考师专家版联表_辽宁_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "报考师专家版联表_辽宁_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 30359,
-        "sha256": "79dadee0bd507056f7510e2beb609a2e80d2830652eca8c7d07042636440dad1",
+        "file_size": 30358,
+        "sha256": "c15f39491762e3ff9a666387fb45920874465ace49eeeb27704534d8c8768d5d",
         "cloud_path": "samples/辽宁/报考师专家版联表_辽宁_2026_样例.xlsx"
       }
     },
@@ -15557,7 +16006,7 @@
     {
       "sample_id": "院校录取分数_辽宁_2026_样例",
       "source": {
-        "file_name": "院校录取分数_辽宁_2026_20260816.xlsx",
+        "file_name": "院校录取分数_辽宁_2026_20261227.xlsx",
         "data_type": "college-score",
         "province_codes": [
           "liaoning"
@@ -15568,17 +16017,17 @@
         "years": [
           "2026"
         ],
-        "row_count": 2153,
+        "row_count": 3178,
         "column_count": 16,
-        "file_size": 157244,
-        "sha256": "44c37c34dd515d0bc36e2071aa824d94ae3bb448972d77b7e1ec3f0338cd81ae",
-        "cloud_path": "data_store/辽宁/院校录取分数_辽宁_2026_20260816.xlsx"
+        "file_size": 230814,
+        "sha256": "7e50740bee7125a1f3a43b91c4e3d9c4eee62446bcaf9c5d2c8321143dc736ec",
+        "cloud_path": "data_store/辽宁/院校录取分数_辽宁_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "院校录取分数_辽宁_2026_样例.xlsx",
         "row_count": 100,
         "file_size": 13177,
-        "sha256": "da5f46cf229b1ac7fd335d3db0eb0f5e85dbb35e740e5f6a642f4934ebf80072",
+        "sha256": "820f2202a4e40a46e37a83a7976d1551e8c5bb84ae870bf8a08297a6038d4e84",
         "cloud_path": "samples/辽宁/院校录取分数_辽宁_2026_样例.xlsx"
       }
     },
@@ -15697,7 +16146,7 @@
     {
       "sample_id": "专业录取分数_重庆_2026_样例",
       "source": {
-        "file_name": "专业录取分数_重庆_2026_20260816.xlsx",
+        "file_name": "专业录取分数_重庆_2026_20261227.xlsx",
         "data_type": "major-score",
         "province_codes": [
           "chongqing"
@@ -15708,17 +16157,17 @@
         "years": [
           "2026"
         ],
-        "row_count": 18328,
+        "row_count": 26418,
         "column_count": 19,
-        "file_size": 1693971,
-        "sha256": "86a30f98388bf7a1962eb94cc181e6de557dfd2a115f8d9a6ff098d617c03e6c",
-        "cloud_path": "data_store/重庆/专业录取分数_重庆_2026_20260816.xlsx"
+        "file_size": 2396409,
+        "sha256": "7f1b2bcbb62a63ad58eb94fe8580ff96cba614ca99c4f5c48118241eacec555c",
+        "cloud_path": "data_store/重庆/专业录取分数_重庆_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "专业录取分数_重庆_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 17317,
-        "sha256": "46a9c815ced43dd02b038ee6e9c4a8a30114023374963dd21b61b19567d3eedd",
+        "file_size": 17315,
+        "sha256": "5b9eb715d7a4cd7fc5a464b70c3bab6054d2a2bb26cb098548c109157dcdfa26",
         "cloud_path": "samples/重庆/专业录取分数_重庆_2026_样例.xlsx"
       }
     },
@@ -15808,7 +16257,7 @@
     {
       "sample_id": "报考师专家版联表_重庆_2026_样例",
       "source": {
-        "file_name": "报考师专家版联表_重庆_2026_20260816.xlsx",
+        "file_name": "报考师专家版联表_重庆_2026_20261227.xlsx",
         "data_type": "expert-linked",
         "province_codes": [
           "chongqing"
@@ -15821,15 +16270,15 @@
         ],
         "row_count": 27142,
         "column_count": 45,
-        "file_size": 5013203,
-        "sha256": "cd5da629470d04c22ab52f63b2d6708e2e4771ec6d96eaa9d9adfe926734ad07",
-        "cloud_path": "data_store/重庆/报考师专家版联表_重庆_2026_20260816.xlsx"
+        "file_size": 5062206,
+        "sha256": "a6d2a44e6289ba06238927fdd3910bc3ebecd98a6952a856aaa1d8c9cf6e9693",
+        "cloud_path": "data_store/重庆/报考师专家版联表_重庆_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "报考师专家版联表_重庆_2026_样例.xlsx",
         "row_count": 100,
         "file_size": 29711,
-        "sha256": "c7a3fa2f13a84ad5dabb0af57692b4dd97c4f5e2d28cd833f39bb3f72b22b896",
+        "sha256": "b0d42c59b376e59cdfe64fde14444840138beb56b95aab419474238bb4094026",
         "cloud_path": "samples/重庆/报考师专家版联表_重庆_2026_样例.xlsx"
       }
     },
@@ -16172,7 +16621,7 @@
     {
       "sample_id": "院校录取分数_重庆_2026_样例",
       "source": {
-        "file_name": "院校录取分数_重庆_2026_20260816.xlsx",
+        "file_name": "院校录取分数_重庆_2026_20261227.xlsx",
         "data_type": "college-score",
         "province_codes": [
           "chongqing"
@@ -16183,17 +16632,17 @@
         "years": [
           "2026"
         ],
-        "row_count": 2233,
+        "row_count": 3646,
         "column_count": 16,
-        "file_size": 162122,
-        "sha256": "8500102ea40bbde0e56cafba9ad8a31114fea9d1c14e0b5e3d5092715d90c09f",
-        "cloud_path": "data_store/重庆/院校录取分数_重庆_2026_20260816.xlsx"
+        "file_size": 260762,
+        "sha256": "ae1dd9521c135895a6ef99b1603b81f771e41ec3c8251b76d32c71f1e2dd52f5",
+        "cloud_path": "data_store/重庆/院校录取分数_重庆_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "院校录取分数_重庆_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 13347,
-        "sha256": "0c8bb80826d404704f7df2ee6d3d284eb465086bf0edad306ff8a0364ad259f3",
+        "file_size": 13346,
+        "sha256": "f05d2dc29951dea7d7104dbf15c4b6ec36d2960acefac03b8bd900e7e861c374",
         "cloud_path": "samples/重庆/院校录取分数_重庆_2026_样例.xlsx"
       }
     },
@@ -16310,6 +16759,34 @@
       }
     },
     {
+      "sample_id": "专业录取分数_陕西_2026_样例",
+      "source": {
+        "file_name": "专业录取分数_陕西_2026_20261227.xlsx",
+        "data_type": "major-score",
+        "province_codes": [
+          "shanxi_xian"
+        ],
+        "province_names": [
+          "陕西"
+        ],
+        "years": [
+          "2026"
+        ],
+        "row_count": 4832,
+        "column_count": 20,
+        "file_size": 501136,
+        "sha256": "61d16b6aeeed8e7dfacd288730e3c69efe8af5ef263aa84933e19534ccd9261d",
+        "cloud_path": "data_store/陕西/专业录取分数_陕西_2026_20261227.xlsx"
+      },
+      "sample": {
+        "file_name": "专业录取分数_陕西_2026_样例.xlsx",
+        "row_count": 100,
+        "file_size": 18762,
+        "sha256": "922d05722de83db1ec70d617d8344a9f90b07c19aa5e75fbac7a0167ddab6e10",
+        "cloud_path": "samples/陕西/专业录取分数_陕西_2026_样例.xlsx"
+      }
+    },
+    {
       "sample_id": "历年一分一段_陕西_历年_样例",
       "source": {
         "file_name": "历年一分一段_陕西_历年_20260815.xlsx",
@@ -16395,7 +16872,7 @@
     {
       "sample_id": "报考师专家版联表_陕西_2026_样例",
       "source": {
-        "file_name": "报考师专家版联表_陕西_2026_20260816.xlsx",
+        "file_name": "报考师专家版联表_陕西_2026_20261227.xlsx",
         "data_type": "expert-linked",
         "province_codes": [
           "shanxi_xian"
@@ -16408,15 +16885,15 @@
         ],
         "row_count": 28382,
         "column_count": 46,
-        "file_size": 5269428,
-        "sha256": "7764fd4f005f63856925803056862bb5a33956bd0a9dae24da85fc9db130b000",
-        "cloud_path": "data_store/陕西/报考师专家版联表_陕西_2026_20260816.xlsx"
+        "file_size": 5233112,
+        "sha256": "3960f4148fff728899a2d08db278b49a02a4ea881967e67a8907cb7c404f3f2d",
+        "cloud_path": "data_store/陕西/报考师专家版联表_陕西_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "报考师专家版联表_陕西_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 31161,
-        "sha256": "be7029815b724f1616fd82ce81c3ff50722777888513e065811e8714e25e18e0",
+        "file_size": 30048,
+        "sha256": "c4d60281e9669c307624aa6a6e401fe78a28856ad7e4995e380145d5ccd9063a",
         "cloud_path": "samples/陕西/报考师专家版联表_陕西_2026_样例.xlsx"
       }
     },
@@ -16757,6 +17234,34 @@
       }
     },
     {
+      "sample_id": "院校录取分数_陕西_2026_样例",
+      "source": {
+        "file_name": "院校录取分数_陕西_2026_20261227.xlsx",
+        "data_type": "college-score",
+        "province_codes": [
+          "shanxi_xian"
+        ],
+        "province_names": [
+          "陕西"
+        ],
+        "years": [
+          "2026"
+        ],
+        "row_count": 1406,
+        "column_count": 17,
+        "file_size": 114484,
+        "sha256": "02e434918685ab65a63501c1d4e50d7f246b40276edc021ccb6a4c49801fc0a6",
+        "cloud_path": "data_store/陕西/院校录取分数_陕西_2026_20261227.xlsx"
+      },
+      "sample": {
+        "file_name": "院校录取分数_陕西_2026_样例.xlsx",
+        "row_count": 100,
+        "file_size": 14411,
+        "sha256": "d979f74efbc252ff84e7773019f3d1f6b78910d93a272d7c28f10dbea32f48e7",
+        "cloud_path": "samples/陕西/院校录取分数_陕西_2026_样例.xlsx"
+      }
+    },
+    {
       "sample_id": "专业录取分数_青海_2022_样例",
       "source": {
         "file_name": "专业录取分数_青海_2022_20260816.xlsx",
@@ -16869,6 +17374,34 @@
       }
     },
     {
+      "sample_id": "专业录取分数_青海_2026_样例",
+      "source": {
+        "file_name": "专业录取分数_青海_2026_20261227.xlsx",
+        "data_type": "major-score",
+        "province_codes": [
+          "qinghai"
+        ],
+        "province_names": [
+          "青海"
+        ],
+        "years": [
+          "2026"
+        ],
+        "row_count": 2046,
+        "column_count": 19,
+        "file_size": 211347,
+        "sha256": "6200eece6dea4f97ce3192168b3a557980c7ae0bfc6dc8f14f9e22ff23dafee2",
+        "cloud_path": "data_store/青海/专业录取分数_青海_2026_20261227.xlsx"
+      },
+      "sample": {
+        "file_name": "专业录取分数_青海_2026_样例.xlsx",
+        "row_count": 100,
+        "file_size": 17279,
+        "sha256": "f100056639f5fa06a68072e0d687f29a51ce92d9ac8169a7dd168018b7837d84",
+        "cloud_path": "samples/青海/专业录取分数_青海_2026_样例.xlsx"
+      }
+    },
+    {
       "sample_id": "历年一分一段_青海_历年_样例",
       "source": {
         "file_name": "历年一分一段_青海_历年_20260815.xlsx",
@@ -16954,7 +17487,7 @@
     {
       "sample_id": "报考师专家版联表_青海_2026_样例",
       "source": {
-        "file_name": "报考师专家版联表_青海_2026_20260816.xlsx",
+        "file_name": "报考师专家版联表_青海_2026_20261227.xlsx",
         "data_type": "expert-linked",
         "province_codes": [
           "qinghai"
@@ -16967,15 +17500,15 @@
         ],
         "row_count": 14323,
         "column_count": 45,
-        "file_size": 2627986,
-        "sha256": "d0aa76de23cac503edae0297462b4f3bd39cbed306cee029c05cb4f0ca21ef77",
-        "cloud_path": "data_store/青海/报考师专家版联表_青海_2026_20260816.xlsx"
+        "file_size": 2614660,
+        "sha256": "9ba050962a1ddff65ddfe5b30378a6cba30497984c4f7cd77c5b22bd73172233",
+        "cloud_path": "data_store/青海/报考师专家版联表_青海_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "报考师专家版联表_青海_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 30389,
-        "sha256": "ef509f5db423e1bb03a6cb7daa62ae29212ea604ca0a6ef9679798b1789781df",
+        "file_size": 30041,
+        "sha256": "0c7a29b335957958af585e4e441ffe2bad7a9c5d248aed24231c83804cbd4eee",
         "cloud_path": "samples/青海/报考师专家版联表_青海_2026_样例.xlsx"
       }
     },
@@ -17316,6 +17849,34 @@
       }
     },
     {
+      "sample_id": "院校录取分数_青海_2026_样例",
+      "source": {
+        "file_name": "院校录取分数_青海_2026_20261227.xlsx",
+        "data_type": "college-score",
+        "province_codes": [
+          "qinghai"
+        ],
+        "province_names": [
+          "青海"
+        ],
+        "years": [
+          "2026"
+        ],
+        "row_count": 539,
+        "column_count": 16,
+        "file_size": 46165,
+        "sha256": "68b5f7c2eae989419df050ba71eb11e971202d2a09b48a9a9877c8ad163aebf5",
+        "cloud_path": "data_store/青海/院校录取分数_青海_2026_20261227.xlsx"
+      },
+      "sample": {
+        "file_name": "院校录取分数_青海_2026_样例.xlsx",
+        "row_count": 100,
+        "file_size": 13707,
+        "sha256": "cc5ad363a28e0669f48b32b4131b8850c286e9e55264e9cbbc75b409d74be94d",
+        "cloud_path": "samples/青海/院校录取分数_青海_2026_样例.xlsx"
+      }
+    },
+    {
       "sample_id": "专业录取分数_黑龙江_2022_样例",
       "source": {
         "file_name": "专业录取分数_黑龙江_2022_20260815.xlsx",
@@ -17374,7 +17935,7 @@
     {
       "sample_id": "专业录取分数_黑龙江_2024_样例",
       "source": {
-        "file_name": "专业录取分数_黑龙江_2024_20260815.xlsx",
+        "file_name": "专业录取分数_黑龙江_2024_20261227.xlsx",
         "data_type": "major-score",
         "province_codes": [
           "heilongjiang"
@@ -17387,15 +17948,15 @@
         ],
         "row_count": 22725,
         "column_count": 20,
-        "file_size": 2273780,
-        "sha256": "0c7147d9eddd612f8fc631814ff1921a118044d54940eb460b10457f9b40a7f8",
-        "cloud_path": "data_store/黑龙江/专业录取分数_黑龙江_2024_20260815.xlsx"
+        "file_size": 2273503,
+        "sha256": "2699e1f24d5641e582a5d61a51bac0c9554bb677dbcd38a2be7214fc023b789d",
+        "cloud_path": "data_store/黑龙江/专业录取分数_黑龙江_2024_20261227.xlsx"
       },
       "sample": {
         "file_name": "专业录取分数_黑龙江_2024_样例.xlsx",
         "row_count": 100,
         "file_size": 18857,
-        "sha256": "afc28d0d9cd3df4517dc3b3af5cd0126afb1f60a6d69ad8c5f51c514ecdb320d",
+        "sha256": "b126c5aa32a58fdac8cfa3b022276582c3385b52c63f46ca092982a832cb55da",
         "cloud_path": "samples/黑龙江/专业录取分数_黑龙江_2024_样例.xlsx"
       }
     },
@@ -17430,7 +17991,7 @@
     {
       "sample_id": "专业录取分数_黑龙江_2026_样例",
       "source": {
-        "file_name": "专业录取分数_黑龙江_2026_20260815.xlsx",
+        "file_name": "专业录取分数_黑龙江_2026_20261227.xlsx",
         "data_type": "major-score",
         "province_codes": [
           "heilongjiang"
@@ -17441,17 +18002,17 @@
         "years": [
           "2026"
         ],
-        "row_count": 2278,
+        "row_count": 7164,
         "column_count": 20,
-        "file_size": 253926,
-        "sha256": "5ff288c7fd085ac8adddc5be2f72b594b4862a71549a095275649929ba71ff99",
-        "cloud_path": "data_store/黑龙江/专业录取分数_黑龙江_2026_20260815.xlsx"
+        "file_size": 755618,
+        "sha256": "1d4394a268f3848530745b94d07bcf4e9b7447ae5570649b9669d640f941db2c",
+        "cloud_path": "data_store/黑龙江/专业录取分数_黑龙江_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "专业录取分数_黑龙江_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 19535,
-        "sha256": "dd6ba203b317d4cc1a4ffa7eb6cab95000667cceb632454d446bcf93e6cb85cc",
+        "file_size": 17499,
+        "sha256": "8efd63214ba2abde66df507867b595f059207a43a20934ee3cef4871c9f52437",
         "cloud_path": "samples/黑龙江/专业录取分数_黑龙江_2026_样例.xlsx"
       }
     },
@@ -17541,7 +18102,7 @@
     {
       "sample_id": "报考师专家版联表_黑龙江_2026_样例",
       "source": {
-        "file_name": "报考师专家版联表_黑龙江_2026_20260816.xlsx",
+        "file_name": "报考师专家版联表_黑龙江_2026_20261227.xlsx",
         "data_type": "expert-linked",
         "province_codes": [
           "heilongjiang"
@@ -17554,22 +18115,22 @@
         ],
         "row_count": 24767,
         "column_count": 46,
-        "file_size": 4529868,
-        "sha256": "45fa00e12f76f755f03f2ef8e8c673a85da67f438b3b8fe0ed2434c163572f03",
-        "cloud_path": "data_store/黑龙江/报考师专家版联表_黑龙江_2026_20260816.xlsx"
+        "file_size": 4560817,
+        "sha256": "61dbb7180b5c2817e077195a3a4c9ffd7944b09608ad61c8ba80d9937f87583e",
+        "cloud_path": "data_store/黑龙江/报考师专家版联表_黑龙江_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "报考师专家版联表_黑龙江_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 33438,
-        "sha256": "4d58f91cb73397a336adabf810b01486f4397d74dab9f018c6acb0b80a62c533",
+        "file_size": 30572,
+        "sha256": "15e6e31342751d9c67fe9f4a9225692c28b6da12fa91b0138ca830de3d12a9a2",
         "cloud_path": "samples/黑龙江/报考师专家版联表_黑龙江_2026_样例.xlsx"
       }
     },
     {
       "sample_id": "招生计划_黑龙江_2024_样例",
       "source": {
-        "file_name": "招生计划_黑龙江_2024_20260815.xlsx",
+        "file_name": "招生计划_黑龙江_2024_20261227.xlsx",
         "data_type": "enrollment-plan",
         "province_codes": [
           "heilongjiang"
@@ -17582,22 +18143,22 @@
         ],
         "row_count": 24090,
         "column_count": 15,
-        "file_size": 1764758,
-        "sha256": "d5464f836b7122281efc2f17d0e3b2e8ffc93de318e4161dcc185b562edd203b",
-        "cloud_path": "data_store/黑龙江/招生计划_黑龙江_2024_20260815.xlsx"
+        "file_size": 1764600,
+        "sha256": "dbe847c954dcd0f2778dcc42d1a2b69dc78f2ffbf1953fc74423818fbc97f92f",
+        "cloud_path": "data_store/黑龙江/招生计划_黑龙江_2024_20261227.xlsx"
       },
       "sample": {
         "file_name": "招生计划_黑龙江_2024_样例.xlsx",
         "row_count": 100,
-        "file_size": 14122,
-        "sha256": "cd3cae94a80da2ce6bb3a23035c986740a7e7fd55690438677769655171c5e4c",
+        "file_size": 14123,
+        "sha256": "e52c3c0badc6d94bc5d2c00a7f8a3e7f365f3c0acc11ab9b0a1e0ef12bf4f8e0",
         "cloud_path": "samples/黑龙江/招生计划_黑龙江_2024_样例.xlsx"
       }
     },
     {
       "sample_id": "招生计划_黑龙江_2025_样例",
       "source": {
-        "file_name": "招生计划_黑龙江_2025_20260815.xlsx",
+        "file_name": "招生计划_黑龙江_2025_20261227.xlsx",
         "data_type": "enrollment-plan",
         "province_codes": [
           "heilongjiang"
@@ -17610,15 +18171,15 @@
         ],
         "row_count": 24128,
         "column_count": 15,
-        "file_size": 1765387,
-        "sha256": "fb5c7b63813b6c94d9341e7f184a5d95b355898478e80d0a5f99414d17b76eaa",
-        "cloud_path": "data_store/黑龙江/招生计划_黑龙江_2025_20260815.xlsx"
+        "file_size": 1765284,
+        "sha256": "f1ef4cc8f800b1efabbf2268a23f11e29bba98dc29ce19d6f8e9fb9c3098fdac",
+        "cloud_path": "data_store/黑龙江/招生计划_黑龙江_2025_20261227.xlsx"
       },
       "sample": {
         "file_name": "招生计划_黑龙江_2025_样例.xlsx",
         "row_count": 100,
         "file_size": 14917,
-        "sha256": "ad5ba963079eabc6fceb3bf8576f50f174ec92a7b3d7d93e24efcb276365e387",
+        "sha256": "36471133f33c292b04083b34ca4b1924ae5810165726473c34f524322082b6ad",
         "cloud_path": "samples/黑龙江/招生计划_黑龙江_2025_样例.xlsx"
       }
     },
@@ -17905,7 +18466,7 @@
     {
       "sample_id": "院校录取分数_黑龙江_2026_样例",
       "source": {
-        "file_name": "院校录取分数_黑龙江_2026_20260815.xlsx",
+        "file_name": "院校录取分数_黑龙江_2026_20261227.xlsx",
         "data_type": "college-score",
         "province_codes": [
           "heilongjiang"
@@ -17916,17 +18477,17 @@
         "years": [
           "2026"
         ],
-        "row_count": 4803,
+        "row_count": 6065,
         "column_count": 17,
-        "file_size": 349407,
-        "sha256": "1486dd8358482ffefdd8cdd8709ba26efc6e6f1b3c419ff2ceb18d6d0a540ccf",
-        "cloud_path": "data_store/黑龙江/院校录取分数_黑龙江_2026_20260815.xlsx"
+        "file_size": 444140,
+        "sha256": "90dfc7a58d06d91c4bf865c5b0e8761879d16dc4424dd384fca5a2f368b4af5a",
+        "cloud_path": "data_store/黑龙江/院校录取分数_黑龙江_2026_20261227.xlsx"
       },
       "sample": {
         "file_name": "院校录取分数_黑龙江_2026_样例.xlsx",
         "row_count": 100,
-        "file_size": 13568,
-        "sha256": "97a9087cd554ce3ae6f346c02216759852f832431df605b2b6104d837cee534b",
+        "file_size": 13600,
+        "sha256": "a596939f2bf2ef5f1d42fb70d26e582689c1d17758b86b993f9174e793de0f22",
         "cloud_path": "samples/黑龙江/院校录取分数_黑龙江_2026_样例.xlsx"
       }
     }
